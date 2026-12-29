@@ -2,7 +2,7 @@
 
 本项目中由贡献者原创的目录说明文字，以及仅在适用法律承认、且贡献者有权授权的范围内，目录的原创选择与编排，采用 [Creative Commons Attribution 4.0 International（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/) 许可。
 
-目录内容的推荐署名为“手感补完计划贡献者”，并链接到本项目；若具体记录另列了贡献者署名，请一并保留。
+目录内容的推荐署名为“游戏补完计划贡献者”，并链接到本项目；若具体记录另列了贡献者署名，请一并保留。
 
 复用这些许可内容时，请按 CC BY 4.0 提供适当署名、许可链接，并说明是否作过修改。完整法律文本见 [CC BY 4.0 legal code](https://creativecommons.org/licenses/by/4.0/legalcode)。本说明不是法律意见。
 
