@@ -1,12 +1,15 @@
 # 贡献资料
 
-公开仓库启用后，可通过 GitHub Issue 投稿，或通过 Pull Request 修改 `data/catalog.json`。请提供作者或官方原链接与作者名。当前目录使用 Nexus Mods、GitHub、Steam 创意工坊、小黑盒，以及本项目已收录的 Gitee 项目页和 B 站文章链接。
+公开仓库启用后，可通过 GitHub Issue 投稿，或通过 Pull Request 修改 `data/catalog.json`。请提供作者或官方原链接与作者名。当前目录使用 Nexus Mods、GitHub、Steam 创意工坊、小黑盒、GameBanana、GitHub Pages 快照、RenoDX 官方 wiki 回退链接、Discord 邀请链接（仅用于 HDR 下载入口只有 Discord 邀请的条目），以及本项目已收录的 Gitee 项目页和 B 站文章链接。
 
 ## 收录原则
 
 - 首版只收 PC 游戏，包括 Steam Deck 上运行的 PC 版。
-- 中文支持分区保留中文补丁与翻译修正的内部类型；DS5 支持页面只筛选原生支持与 MOD 支持。
-- 页面条目显示游戏名、资料名称、作者名、原始来源链接和支持类型标签；中文补丁与翻译修正统一显示“中文支持”，DS5 条目显示“原生支持”或“MOD 支持”，在全部列表和搜索结果中也保留标签。英文游戏名或其他常用名可填搜索别名，供中英文检索。
+- 中文支持分区保留中文补丁与翻译修正的内部类型；DS5 支持页面只筛选原生支持与 MOD 支持；HDR 支持分区只收录 RenoDX Mods wiki 主表中状态为绿色勾选（Working, Playable）的 PC 游戏条目，作者保留 Maintainer 列原文；不收录试验中、未确认或非 PC 的条目，也不收录通用引擎兼容表、Related Mods 与 Deprecated mods。
+- 页面条目显示游戏名、资料名称、作者名、原始来源链接和支持类型标签；中文补丁与翻译修正统一显示“中文支持”，DS5 条目显示“原生支持”或“MOD 支持”，HDR 条目显示“HDR 支持”，在全部列表和搜索结果中也保留标签。英文游戏名或其他常用名可填搜索别名，供中英文检索；含英文的别名可能显示在游戏名后的括号中。
+- 游戏名优先使用官方或 Steam 简体中文名，缺失时使用可信百科或游戏库常用译名；没有可靠中文名的可保留英文名。官方中文名中的拉丁字母、缩写、数字或罗马数字可以保留，不强制改成纯中文。英文原名、旧称和常见别称应写入 `gameAliases`，保留并去重。
+- 资料名称 `title` 使用原发布页上的具体名称，不用泛称代替；HDR 条目含 Nexus Mods 链接时使用 N 网发布页的 MOD 原名，没有 N 网链接、仅以 RenoDX wiki 等为来源时保持 `RenoDX HDR`。
+- HDR 条目在 RenoDX wiki 的下载入口只有 Discord 邀请链接时，应同时保留 GitHub wiki 页面链接和 Discord 邀请链接（GitHub 链接在前），并标记 `discordOnly: true`；页面会在 `HDR 支持` 后以相同标签格式标注“仅Discord邀请链接，需自行注册下载”。
 - 只提交可公开核查的原作者 / 官方来源链接；来源链接仅作索引，不代表平台背书。请确认链接公开可访问并遵守来源平台规则。本站不复制、托管或框入游戏 / MOD 文件、图片或他人长段文本。
 - 未确认作者身份时保留来源页显示的账号名称，不自行补全身份关系。
 
@@ -20,5 +23,6 @@
 ## 提交前
 
 - 确保 `id` 唯一，`section` 和 `kind` 与 README 说明一致；署名单独记录在 `attribution` 时会由项目维护者处理。
+- 核对游戏名、搜索别名和资料名称符合上述规则；HDR 仅 Discord 邀请链接的条目确认 `discordOnly: true` 且 GitHub 链接在前。
 - 更新资料后运行 `node scripts/build.mjs`，并把生成后的根目录 `index.html` 一并提交。
 - 不确定自己是否有权提交的原创文字时，只提交游戏名、作者名和来源链接。

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-31",
   "contentLicense": "CC-BY-4.0; see LICENSE-DATA.md for scope and attribution",
   "contentAttribution": "游戏补完计划贡献者",
   "entries": [
@@ -7802,6 +7802,3741 @@
       "author": "源太子（zxl5016）等汉化成员",
       "links": [
         "https://www.bilibili.com/opus/1124925713772707849/"
+      ]
+    },
+    {
+      "id": "007-first-light-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "007：初露锋芒",
+      "title": "RenoDX - HDR - Rendering Enhancements - Color Grade for 007 First Light",
+      "author": "Musa",
+      "links": [
+        "https://www.nexusmods.com/007firstlight/mods/37",
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-007firstlight.addon64"
+      ],
+      "gameAliases": [
+        "007 First Light",
+        "007: First Light",
+        "James Bond 007: First Light"
+      ]
+    },
+    {
+      "id": "1000xresist-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "1000X回击",
+      "title": "RenoDX HDR",
+      "author": "Ritsu",
+      "links": [
+        "https://mohannedelfatih.github.io/renodx/renodx-1000xresist.addon64"
+      ],
+      "gameAliases": [
+        "1000xRESIST",
+        "1000x抵抗",
+        "1000X回溯"
+      ]
+    },
+    {
+      "id": "absolum-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "绝对魔权",
+      "title": "RenoDX HDR",
+      "author": "OopyDoopy (Jon)",
+      "links": [
+        "https://oopydoopy.github.io/renodx/renodx-absolum.addon64"
+      ],
+      "gameAliases": [
+        "Absolum"
+      ]
+    },
+    {
+      "id": "ai-the-somnium-files-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "AI：梦境档案",
+      "title": "RenoDX HDR",
+      "author": "Akuru",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-aisomniumfiles.addon64"
+      ],
+      "gameAliases": [
+        "AI: The Somnium Files"
+      ]
+    },
+    {
+      "id": "alice-madness-returns-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "爱丽丝：疯狂回归",
+      "title": "RenoDX HDR",
+      "author": "Steve161803",
+      "links": [
+        "https://github.com/steve161803/renodx/releases/download/snapshot/renodx-alicemadnessreturns.addon32"
+      ],
+      "gameAliases": [
+        "Alice: Madness Returns"
+      ]
+    },
+    {
+      "id": "a-plague-tale-innocence-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "瘟疫传说：无罪",
+      "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "author": "Voosh",
+      "links": [
+        "https://www.nexusmods.com/aplaguetaleinnocence/mods/29/",
+        "https://clshortfuse.github.io/renodx/renodx-aptinnocence.addon64"
+      ],
+      "gameAliases": [
+        "A Plague Tale: Innocence"
+      ]
+    },
+    {
+      "id": "a-plague-tale-requiem-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "瘟疫传说：安魂曲",
+      "title": "RenoDX - HDR Fix - Color Grade - Effects",
+      "author": "Hartapfel",
+      "links": [
+        "https://www.nexusmods.com/aplaguetalerequiem/mods/50"
+      ],
+      "gameAliases": [
+        "A Plague Tale: Requiem"
+      ]
+    },
+    {
+      "id": "arknights-endfield-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "明日方舟：终末地",
+      "title": "RenoDX HDR",
+      "author": "Spiwar & Forge & Rat",
+      "links": [
+        "https://itsthesewerrat.github.io/renodx/renodx-endfield.addon64"
+      ],
+      "gameAliases": [
+        "Arknights: Endfield"
+      ]
+    },
+    {
+      "id": "armored-core-vi-fires-of-rubicon-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "机战佣兵VI 境界天火",
+      "title": "RenoDX HDR",
+      "author": "Ritsu",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-fromsoft_engine.addon64"
+      ],
+      "gameAliases": [
+        "ARMORED CORE™ VI FIRES OF RUBICON™",
+        "ARMORED CORE VI FIRES OF RUBICON",
+        "装甲核心VI：境界天火",
+        "装甲核心VI 境界天火"
+      ]
+    },
+    {
+      "id": "assassin-s-creed-director-s-cut-edition-dx10-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "刺客信条：导演剪辑版",
+      "title": "RenoDX HDR",
+      "author": "Musa",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-asscreed1.addon32"
+      ],
+      "gameAliases": [
+        "Assassin's Creed™: Director's Cut Edition (DX10)",
+        "Assassin's Creed: Director's Cut Edition (DX10)",
+        "Assassin's Creed: Director's Cut Edition"
+      ]
+    },
+    {
+      "id": "assassin-s-creed-ii-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "刺客信条2",
+      "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "author": "Hartapfel",
+      "links": [
+        "https://www.nexusmods.com/assassinscreedii/mods/250",
+        "https://github.com/hartapfel/renodx/releases/download/asscreedeziotrilogy-snapshot/renodx-asscreedeziotrilogy.addon32"
+      ],
+      "gameAliases": [
+        "Assassin’s Creed® II",
+        "Assassin's Creed II",
+        "Assassin’s Creed II",
+        "刺客信条II"
+      ]
+    },
+    {
+      "id": "assassin-s-creed-brotherhood-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "刺客信条：兄弟会",
+      "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "author": "Hartapfel",
+      "links": [
+        "https://www.nexusmods.com/assassinscreedbrotherhood/mods/265",
+        "https://github.com/hartapfel/renodx/releases/download/asscreedeziotrilogy-snapshot/renodx-asscreedeziotrilogy.addon32"
+      ],
+      "gameAliases": [
+        "Assassin’s Creed® Brotherhood",
+        "Assassin's Creed Brotherhood",
+        "Assassin’s Creed Brotherhood"
+      ]
+    },
+    {
+      "id": "assassin-s-creed-revelations-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "刺客信条：启示录",
+      "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "author": "Hartapfel",
+      "links": [
+        "https://www.nexusmods.com/assassinscreedrevelations/mods/190",
+        "https://github.com/hartapfel/renodx/releases/download/asscreedeziotrilogy-snapshot/renodx-asscreedeziotrilogy.addon32"
+      ],
+      "gameAliases": [
+        "Assassin’s Creed® Revelations",
+        "Assassin's Creed Revelations",
+        "Assassin’s Creed Revelations"
+      ]
+    },
+    {
+      "id": "assassin-s-creed-iii-original-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "刺客信条3",
+      "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "author": "Hartapfel",
+      "links": [
+        "https://www.nexusmods.com/assassinscreediii/mods/161"
+      ],
+      "gameAliases": [
+        "Assassin’s Creed® III Original",
+        "Assassin's Creed III Original",
+        "Assassin’s Creed III Original",
+        "刺客信条III"
+      ]
+    },
+    {
+      "id": "assassin-s-creed-iii-remastered-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "刺客信条3：重制版",
+      "title": "RenoDX - HDR Fix - Nvidia DLAA Support  - Color Grade - Effects",
+      "author": "Hartapfel",
+      "links": [
+        "https://www.nexusmods.com/assassinscreediiiremastered/mods/169"
+      ],
+      "gameAliases": [
+        "Assassin’s Creed® III Remastered",
+        "Assassin's Creed III Remastered",
+        "Assassin’s Creed III Remastered"
+      ]
+    },
+    {
+      "id": "assassin-s-creed-liberation-remastered-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "刺客信条3：解放 重制版",
+      "title": "RenoDX HDR",
+      "author": "Lego Liam Neeson",
+      "links": [
+        "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-AssassinsCreedLiberation.addon64"
+      ],
+      "gameAliases": [
+        "Assassin’s Creed® Liberation Remastered",
+        "Assassin's Creed Liberation Remastered",
+        "Assassin’s Creed Liberation Remastered"
+      ]
+    },
+    {
+      "id": "assassin-s-creed-black-flag-resynced-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "刺客信条：黑旗 记忆重置",
+      "title": "RenoDX - HDR - Color Grade",
+      "author": "Musa",
+      "links": [
+        "https://www.nexusmods.com/assassinscreedblackflagresynced/mods/42"
+      ],
+      "gameAliases": [
+        "Assassin’s Creed®: Black Flag Resynced",
+        "Assassin's Creed: Black Flag Resynced",
+        "Assassin’s Creed: Black Flag Resynced"
+      ]
+    },
+    {
+      "id": "assassin-s-creed-rogue-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "刺客信条：叛变",
+      "title": "RenoDX HDR",
+      "author": "Lego Liam Neeson",
+      "links": [
+        "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-AssassinsCreedRogue.addon64"
+      ],
+      "gameAliases": [
+        "Assassin’s Creed® Rogue",
+        "Assassin's Creed Rogue",
+        "Assassin’s Creed Rogue"
+      ]
+    },
+    {
+      "id": "assassin-s-creed-unity-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "刺客信条：大革命",
+      "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "author": "Voosh",
+      "links": [
+        "https://www.nexusmods.com/assassinscreedunity/mods/321"
+      ],
+      "gameAliases": [
+        "Assassin’s Creed® Unity",
+        "Assassin's Creed Unity",
+        "Assassin’s Creed Unity"
+      ]
+    },
+    {
+      "id": "assassin-s-creed-syndicate-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "刺客信条：枭雄",
+      "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "author": "Voosh",
+      "links": [
+        "https://www.nexusmods.com/assassinscreedsyndicate/mods/157"
+      ],
+      "gameAliases": [
+        "Assassin’s Creed® Syndicate",
+        "Assassin's Creed Syndicate",
+        "Assassin’s Creed Syndicate"
+      ]
+    },
+    {
+      "id": "assassin-s-creed-origins-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "刺客信条：起源",
+      "title": "RenoDX - HDR Fix for Assassin's Creed Origins",
+      "author": "Musa",
+      "links": [
+        "https://www.nexusmods.com/assassinscreedorigins/mods/266",
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-asscreedorigins-odyssey.addon64"
+      ],
+      "gameAliases": [
+        "Assassin’s Creed® Origins",
+        "Assassin's Creed Origins",
+        "Assassin’s Creed Origins"
+      ]
+    },
+    {
+      "id": "assassin-s-creed-odyssey-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "刺客信条：奥德赛",
+      "title": "RenoDX - HDR Fix for Assassin's Creed Odyssey",
+      "author": "Musa",
+      "links": [
+        "https://www.nexusmods.com/assassinscreedodyssey/mods/368",
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-asscreedorigins-odyssey.addon64"
+      ],
+      "gameAliases": [
+        "Assassin’s Creed® Odyssey",
+        "Assassin's Creed Odyssey",
+        "Assassin’s Creed Odyssey"
+      ]
+    },
+    {
+      "id": "assassin-s-creed-valhalla-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "刺客信条：英灵殿",
+      "title": "RenoDX - HDR Fix for Assassin's Creed Valhalla",
+      "author": "Musa",
+      "links": [
+        "https://www.nexusmods.com/assassinscreedvalhalla/mods/347",
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-asscreedvalhalla.addon64"
+      ],
+      "gameAliases": [
+        "Assassin’s Creed® Valhalla",
+        "Assassin's Creed Valhalla",
+        "Assassin’s Creed Valhalla"
+      ]
+    },
+    {
+      "id": "assassin-s-creed-mirage-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "刺客信条：幻景",
+      "title": "RenoDX - HDR Fix for Assassin's Creed Mirage",
+      "author": "Musa",
+      "links": [
+        "https://www.nexusmods.com/assassinscreedmirage/mods/160",
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-asscreedmirage.addon64"
+      ],
+      "gameAliases": [
+        "Assassin’s Creed® Mirage",
+        "Assassin's Creed Mirage",
+        "Assassin’s Creed Mirage"
+      ]
+    },
+    {
+      "id": "assassin-s-creed-shadows-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "刺客信条：影",
+      "title": "RenoDX - HDR Fix for Assassin's Creed Shadows",
+      "author": "Musa",
+      "links": [
+        "https://www.nexusmods.com/assassinscreedshadows/mods/18",
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-asscreedshadows.addon64"
+      ],
+      "gameAliases": [
+        "Assassin’s Creed® Shadows",
+        "Assassin's Creed Shadows",
+        "Assassin’s Creed Shadows"
+      ]
+    },
+    {
+      "id": "assetto-corsa-evo-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "神力科莎EVO",
+      "title": "RenoDX - HDR - Bloom - Color Grade for Assetto Corsa EVO",
+      "author": "Bit Viper",
+      "links": [
+        "https://www.nexusmods.com/assettocorsaevo/mods/8"
+      ],
+      "gameAliases": [
+        "Assetto Corsa EVO"
+      ]
+    },
+    {
+      "id": "atelier-ryza-ever-darkness-and-the-secret-hideout-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "莱莎的炼金工房 ～常暗女王与秘密藏身处～",
+      "title": "RenoDX HDR",
+      "author": "Akuru",
+      "links": [
+        "https://akuru-q.github.io/renodx/renodx-ryza.addon64"
+      ],
+      "gameAliases": [
+        "Atelier Ryza: Ever Darkness & the Secret Hideout"
+      ]
+    },
+    {
+      "id": "atelier-ryza-2-lost-legends-and-the-secret-fairy-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "莱莎的炼金工房2 ～失落传说与秘密妖精～",
+      "title": "RenoDX HDR",
+      "author": "Marat",
+      "links": [
+        "https://marat569.github.io/renodx/renodx-ryza2.addon64"
+      ],
+      "gameAliases": [
+        "Atelier Ryza 2: Lost Legends & the Secret Fairy"
+      ]
+    },
+    {
+      "id": "atelier-ryza-3-alchemist-of-the-end-and-the-secret-key-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "莱莎的炼金工房3 ～终结之炼金术士与秘密钥匙～",
+      "title": "RenoDX HDR",
+      "author": "Marat",
+      "links": [
+        "https://marat569.github.io/renodx/renodx-ryza3.addon64"
+      ],
+      "gameAliases": [
+        "Atelier Ryza 3: Alchemist of the End & the Secret Key"
+      ]
+    },
+    {
+      "id": "atelier-ryza-ever-darkness-and-the-secret-hideout-dx-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "莱莎的炼金工房 ～常暗女王与秘密藏身处～",
+      "title": "RenoDX HDR",
+      "author": "Akuru",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-atelierryzadx.addon64"
+      ],
+      "gameAliases": [
+        "莱莎的炼金工房 ～常暗女王与秘密藏身处～ DX",
+        "Atelier Ryza: Ever Darkness & the Secret Hideout DX"
+      ]
+    },
+    {
+      "id": "atelier-sophie-the-alchemist-of-the-mysterious-book-dx-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "苏菲的炼金工房 ～不可思议书的炼金术士～",
+      "title": "RenoDX HDR",
+      "author": "Marat",
+      "links": [
+        "https://marat569.github.io/renodx/renodx-sophie1.addon64"
+      ],
+      "gameAliases": [
+        "苏菲的炼金工房 ～不可思议书的炼金术士～ DX",
+        "Atelier Sophie: The Alchemist of the Mysterious Book DX"
+      ]
+    },
+    {
+      "id": "atlas-fallen-reign-of-sand-dx12-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "尘封大陆：沙之王国",
+      "title": "RenoDX HDR",
+      "author": "Akuru",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-atlasfallen.addon64"
+      ],
+      "gameAliases": [
+        "Atlas Fallen: Reign Of Sand (DX12)",
+        "Atlas Fallen: Reign Of Sand"
+      ]
+    },
+    {
+      "id": "avatar-frontiers-of-pandora-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "阿凡达：潘多拉边境",
+      "title": "RenoDX HDR",
+      "author": "Musa",
+      "links": [
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-avatarfop-swoutlaws.addon64"
+      ],
+      "gameAliases": [
+        "Avatar: Frontiers of Pandora™",
+        "Avatar: Frontiers of Pandora"
+      ]
+    },
+    {
+      "id": "avowed-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "宣誓",
+      "title": "RenoDX - HDR - Tonemap - Bloom - Color Grade",
+      "author": "Ritsu",
+      "links": [
+        "https://www.nexusmods.com/avowed/mods/101?tab=description"
+      ],
+      "gameAliases": [
+        "Avowed"
+      ]
+    },
+    {
+      "id": "baldur-s-gate-3-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "博德之门3",
+      "title": "RenoDX - HDR - Tonemap - for Baldur's Gate 3",
+      "author": "Musa & Forge",
+      "links": [
+        "https://www.nexusmods.com/baldursgate3/mods/15892"
+      ],
+      "gameAliases": [
+        "Baldur's Gate 3"
+      ]
+    },
+    {
+      "id": "batman-arkham-knight-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "蝙蝠侠：阿卡姆骑士",
+      "title": "RenoDX HDR",
+      "author": "ShortFuse",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-batmanak.addon64"
+      ],
+      "gameAliases": [
+        "Batman™: Arkham Knight",
+        "Batman: Arkham Knight"
+      ]
+    },
+    {
+      "id": "batman-arkham-asylum-goty-edition-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "蝙蝠侠：阿卡姆疯人院 年度版",
+      "title": "RenoDX - HDR for Batman Arkham Asylum",
+      "author": "Musa",
+      "links": [
+        "https://www.nexusmods.com/batmanarkhamasylum/mods/283",
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-batmanaa.addon32"
+      ],
+      "gameAliases": [
+        "Batman: Arkham Asylum GOTY Edition"
+      ]
+    },
+    {
+      "id": "batman-arkham-city-goty-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "蝙蝠侠：阿卡姆之城 年度版",
+      "title": "RenoDX HDR",
+      "author": "boostedwarr",
+      "links": [
+        "https://github.com/ldavid1994/renodx/releases/download/batmanac-snapshot/renodx-batmanac.zip"
+      ],
+      "gameAliases": [
+        "Batman: Arkham City GOTY",
+        "Batman: Arkham City",
+        "Arkham City",
+        "Batman Arkham City"
+      ]
+    },
+    {
+      "id": "beyond-blue-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "深海超越",
+      "title": "RenoDX HDR",
+      "author": "Musa",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-beyondblue.addon64"
+      ],
+      "gameAliases": [
+        "Beyond Blue",
+        "蓝海之外",
+        "超越蔚蓝"
+      ]
+    },
+    {
+      "id": "beyond-good-and-evil-20th-anniversary-edition-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "超越善恶：20周年纪念版",
+      "title": "RenoDX - Native HDR - SSGI - GTVBAO - Better Graphics",
+      "author": "Ostad",
+      "links": [
+        "https://www.nexusmods.com/beyondgoodandevil20thanniversaryedition/mods/1"
+      ],
+      "gameAliases": [
+        "Beyond Good and Evil - 20th Anniversary Edition"
+      ]
+    },
+    {
+      "id": "black-desert-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "黑色沙漠",
+      "title": "RenoDX HDR",
+      "author": "Forge",
+      "links": [
+        "https://sgtforgery.github.io/renodx/renodx-black-desert-online.addon64"
+      ],
+      "gameAliases": [
+        "Black Desert"
+      ]
+    },
+    {
+      "id": "borderlands-2-and-the-pre-sequel-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "无主之地2 & 无主之地：前传",
+      "title": "RenoDX HDR",
+      "author": "Steve161803",
+      "links": [
+        "https://github.com/steve161803/renodx/releases/download/snapshot/renodx-borderlands2.addon32"
+      ],
+      "gameAliases": [
+        "Borderlands 2 & The Pre-Sequel"
+      ]
+    },
+    {
+      "id": "bulletstorm-full-clip-edition-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "子弹风暴：完全版",
+      "title": "RenoDX HDR",
+      "author": "Voosh",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-bulletstormfullclip.addon64"
+      ],
+      "gameAliases": [
+        "Bulletstorm: Full Clip Edition"
+      ]
+    },
+    {
+      "id": "call-of-duty-2-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "使命召唤2",
+      "title": "RenoDX HDR",
+      "author": "Lego Liam Neeson",
+      "links": [
+        "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-COD2.addon32"
+      ],
+      "gameAliases": [
+        "Call of Duty® 2",
+        "Call of Duty 2"
+      ]
+    },
+    {
+      "id": "call-of-duty-4-modern-warfare-2007-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "使命召唤4：现代战争",
+      "title": "RenoDX HDR",
+      "author": "Lego Liam Neeson",
+      "links": [
+        "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-COD4.addon32"
+      ],
+      "gameAliases": [
+        "Call of Duty® 4: Modern Warfare® (2007)",
+        "Call of Duty 4: Modern Warfare (2007)",
+        "Call of Duty 4: Modern Warfare"
+      ]
+    },
+    {
+      "id": "call-of-duty-world-at-war-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "使命召唤：战争世界",
+      "title": "RenoDX HDR",
+      "author": "Lego Liam Neeson",
+      "links": [
+        "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-CODDX11.addon64"
+      ],
+      "gameAliases": [
+        "Call of Duty®: World at War",
+        "Call of Duty: World at War"
+      ]
+    },
+    {
+      "id": "call-of-duty-black-ops-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "使命召唤：黑色行动",
+      "title": "RenoDX Call of Duty black ops 1",
+      "author": "Lego Liam Neeson",
+      "links": [
+        "https://www.nexusmods.com/callofdutyblackops/mods/23",
+        "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-CODDX11.addon64"
+      ],
+      "gameAliases": [
+        "Call of Duty®: Black Ops",
+        "Call of Duty: Black Ops"
+      ]
+    },
+    {
+      "id": "call-of-duty-modern-warfare-3-2011-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "使命召唤：现代战争3",
+      "title": "RenoDX Call of Duty Modern Warfare 3 64 bit.",
+      "author": "Lego Liam Neeson",
+      "links": [
+        "https://www.nexusmods.com/callofdutymodernwarfare3/mods/38",
+        "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-CODDX11.addon64"
+      ],
+      "gameAliases": [
+        "Call of Duty®: Modern Warfare® 3 (2011)",
+        "Call of Duty: Modern Warfare 3 (2011)",
+        "Call of Duty: Modern Warfare 3"
+      ]
+    },
+    {
+      "id": "call-of-duty-black-ops-ii-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "使命召唤：黑色行动II",
+      "title": "RenoDX HDR",
+      "author": "Lego Liam Neeson",
+      "links": [
+        "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-CODDX11.addon64"
+      ],
+      "gameAliases": [
+        "Call of Duty®: Black Ops II",
+        "Call of Duty: Black Ops II"
+      ]
+    },
+    {
+      "id": "call-of-duty-ghosts-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "使命召唤：幽灵",
+      "title": "RenoDX HDR",
+      "author": "Lego Liam Neeson",
+      "links": [
+        "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-CODDX11.addon64"
+      ],
+      "gameAliases": [
+        "Call of Duty®: Ghosts",
+        "Call of Duty: Ghosts"
+      ]
+    },
+    {
+      "id": "call-of-duty-wwii-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "使命召唤：二战",
+      "title": "RenoDX HDR",
+      "author": "Lego Liam Neeson",
+      "links": [
+        "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-CODWW2.addon64"
+      ],
+      "gameAliases": [
+        "Call of Duty®: WWII",
+        "Call of Duty: WWII"
+      ]
+    },
+    {
+      "id": "call-of-duty-black-ops-4-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "使命召唤：黑色行动4",
+      "title": "RenoDX - HDR Fixes for Call of Duty Black Ops 4",
+      "author": "XgarhontX",
+      "links": [
+        "https://www.nexusmods.com/callofdutyblackops4/mods/1"
+      ],
+      "gameAliases": [
+        "Call of Duty®: Black Ops 4",
+        "Call of Duty: Black Ops 4"
+      ]
+    },
+    {
+      "id": "call-of-duty-black-ops-cold-war-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "使命召唤：黑色行动冷战",
+      "title": "RenoDX HDR",
+      "author": "Lego Liam Neeson",
+      "links": [
+        "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-CODColdWar.addon64"
+      ],
+      "gameAliases": [
+        "Call of Duty®: Black Ops Cold War",
+        "Call of Duty: Black Ops Cold War"
+      ]
+    },
+    {
+      "id": "call-of-juarez-dx10-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "狂野西部",
+      "title": "RenoDX HDR",
+      "author": "MaxG3D",
+      "links": [
+        "https://github.com/clshortfuse/renodx/releases/download/snapshot/renodx-callofjuarez.addon32"
+      ],
+      "gameAliases": [
+        "Call of Juarez (DX10)",
+        "Call of Juarez"
+      ]
+    },
+    {
+      "id": "castlevania-lords-of-shadow-ultimate-edition-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "恶魔城：暗影之王 终极版",
+      "title": "RenoDX HDR",
+      "author": "OopyDoopy and Voosh",
+      "links": [
+        "https://oopydoopy.github.io/renodx/renodx-castlevanialos.addon32"
+      ],
+      "gameAliases": [
+        "Castlevania: Lords of Shadow - Ultimate Edition"
+      ]
+    },
+    {
+      "id": "child-of-light-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "光之子",
+      "title": "RenoDX HDR",
+      "author": "Steve161803",
+      "links": [
+        "https://github.com/steve161803/renodx/releases/download/snapshot/renodx-childoflight.addon32"
+      ],
+      "gameAliases": [
+        "Child of Light"
+      ]
+    },
+    {
+      "id": "citizen-sleeper-2-starward-vector-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "深空梦里人2：逐星之旅",
+      "title": "RenoDX HDR",
+      "author": "Ritsu",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-citizensleeper2.addon64"
+      ],
+      "gameAliases": [
+        "Citizen Sleeper 2: Starward Vector"
+      ]
+    },
+    {
+      "id": "clair-obscur-expedition-33-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "光与影：33号远征队",
+      "title": "RenoDX - HDR - Tonemap - Color Grade",
+      "author": "Ritsu & Musa",
+      "links": [
+        "https://www.nexusmods.com/clairobscurexpedition33/mods/6",
+        "https://github.com/clshortfuse/renodx/releases/download/snapshot/renodx-clairobscur_expedition33.addon64"
+      ],
+      "gameAliases": [
+        "Clair Obscur: Expedition 33"
+      ]
+    },
+    {
+      "id": "code-vein-ii-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "噬血代码 II",
+      "title": "RenoDX HDR",
+      "author": "Marat",
+      "links": [
+        "https://github.com/clshortfuse/renodx/discussions/494"
+      ],
+      "gameAliases": [
+        "CODE VEIN 噬血代码 II",
+        "CODE VEIN II"
+      ]
+    },
+    {
+      "id": "control-resonant-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "控制: 共振",
+      "title": "RenoDX - Improved HDR Tone Mapping and Color Grading",
+      "author": "Musa",
+      "links": [
+        "https://www.nexusmods.com/controlresonant/mods/92",
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-controlresonant.addon64"
+      ],
+      "gameAliases": [
+        "CONTROL Resonant",
+        "Control Resonant"
+      ]
+    },
+    {
+      "id": "cronos-the-new-dawn-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "时间旅者：重生曙光",
+      "title": "Black Floor Fix - RenoDX",
+      "author": "Ersh",
+      "links": [
+        "https://www.nexusmods.com/cronosthenewdawn/mods/13"
+      ],
+      "gameAliases": [
+        "Cronos: The New Dawn"
+      ]
+    },
+    {
+      "id": "cyberpunk-2077-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "赛博朋克 2077",
+      "title": "RenoDX - HDR Fix - Bloom - Vignette - Color Grade - Film Grain",
+      "author": "ShortFuse",
+      "links": [
+        "https://www.nexusmods.com/cyberpunk2077/mods/13912",
+        "https://clshortfuse.github.io/renodx/renodx-cp2077.addon64"
+      ],
+      "gameAliases": [
+        "Cyberpunk 2077",
+        "CP2077",
+        "CET"
+      ]
+    },
+    {
+      "id": "dark-souls-remastered-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "黑暗之魂：重制版",
+      "title": "RenoDX - HDR - Color Grade",
+      "author": "Musa",
+      "links": [
+        "https://www.nexusmods.com/darksoulsremastered/mods/822",
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-darksouls.addon64"
+      ],
+      "gameAliases": [
+        "DARK SOULS™: REMASTERED",
+        "DARK SOULS: REMASTERED"
+      ]
+    },
+    {
+      "id": "darksiders-warmastered-edition-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "暗黑血统：战神版",
+      "title": "RenoDX - Post Processing Overhaul - Native HDR - Improved SDR",
+      "author": "OopyDoopy (Jon)",
+      "links": [
+        "https://www.nexusmods.com/darksiderswarmasterededition/mods/22",
+        "https://oopydoopy.github.io/renodx/renodx-darksiders-warmastered.addon32"
+      ],
+      "gameAliases": [
+        "Darksiders Warmastered Edition"
+      ]
+    },
+    {
+      "id": "dead-island-2-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "死亡岛2",
+      "title": "RenoDX HDR",
+      "author": "Musa",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-deadisland2.addon64"
+      ],
+      "gameAliases": [
+        "Dead Island 2"
+      ]
+    },
+    {
+      "id": "dead-rising-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "丧尸围城",
+      "title": "RenoDX - HDR - DLSS FSR - Xbox360 Gamma - Better Graphics",
+      "author": "Ostad",
+      "links": [
+        "https://www.nexusmods.com/deadrising/mods/37"
+      ],
+      "gameAliases": [
+        "Dead Rising"
+      ]
+    },
+    {
+      "id": "dead-space-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "死亡空间：重制版",
+      "title": "RenoDX HDR",
+      "author": "Musa",
+      "links": [
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-deadspace.addon64"
+      ],
+      "gameAliases": [
+        "Dead Space",
+        "Dead Space (2023)",
+        "Dead Space Remake"
+      ]
+    },
+    {
+      "id": "death-stranding-2-on-the-beach-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "死亡搁浅2：冥滩之上",
+      "title": "RenoDX - HDR Fix for Death Stranding 2",
+      "author": "Musa",
+      "links": [
+        "https://www.nexusmods.com/deathstranding2onthebeach/mods/8",
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-deathstranding2.addon64"
+      ],
+      "gameAliases": [
+        "DEATH STRANDING 2: ON THE BEACH",
+        "Death Stranding 2: On the Beach",
+        "死亡搁浅2",
+        "死亡搁浅二",
+        "DEATH STRANDING 2",
+        "DS2"
+      ]
+    },
+    {
+      "id": "deus-ex-mankind-divided-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "杀出重围：人类分裂",
+      "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "author": "ShortFuse",
+      "links": [
+        "https://www.nexusmods.com/deusexmankinddivided/mods/28",
+        "https://clshortfuse.github.io/renodx/renodx-dxmd.addon64"
+      ],
+      "gameAliases": [
+        "Deus Ex: Mankind Divided™",
+        "Deus Ex: Mankind Divided"
+      ]
+    },
+    {
+      "id": "devil-may-cry-5-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "鬼泣5",
+      "title": "RenoDX - HDR Black Floor - Tonemap - PQ - LUT fix for Devil May Cry 5",
+      "author": "Musa",
+      "links": [
+        "https://www.nexusmods.com/devilmaycry5/mods/4044",
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-dmc5.addon64"
+      ],
+      "gameAliases": [
+        "Devil May Cry 5",
+        "鬼泣五",
+        "DMC5"
+      ]
+    },
+    {
+      "id": "dirt-4-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "尘埃4",
+      "title": "RenoDX - HDR - Color Grade for DiRT 4",
+      "author": "Bit Viper",
+      "links": [
+        "https://www.nexusmods.com/dirt4/mods/3"
+      ],
+      "gameAliases": [
+        "DiRT 4"
+      ]
+    },
+    {
+      "id": "dirt-rally-2-0-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "尘埃拉力赛2.0",
+      "title": "RenoDX - HDR - PostFX - Color Grade for DiRT Rally 2.0",
+      "author": "Bit Viper",
+      "links": [
+        "https://www.nexusmods.com/dirtrally2/mods/8"
+      ],
+      "gameAliases": [
+        "DiRT Rally 2.0"
+      ]
+    },
+    {
+      "id": "dishonored-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "耻辱",
+      "title": "RenoDX HDR",
+      "author": "OopyDoopy (Jon)",
+      "links": [
+        "https://oopydoopy.github.io/renodx/renodx-dishonored.addon32",
+        "https://oopydoopy.github.io/renodx/renodx-dishonored.addon64"
+      ],
+      "gameAliases": [
+        "Dishonored",
+        "羞辱",
+        "冤罪杀机"
+      ]
+    },
+    {
+      "id": "doom-3-dhewm3-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "毁灭战士3",
+      "title": "RenoDX HDR",
+      "author": "Lego Liam Neeson",
+      "links": [
+        "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-doom3.addon32"
+      ],
+      "gameAliases": [
+        "Doom 3 (Dhewm3)"
+      ]
+    },
+    {
+      "id": "doom-the-dark-ages-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "毁灭战士：黑暗时代",
+      "title": "RenoDX HDR",
+      "author": "Musa",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-doom-tda.addon64"
+      ],
+      "gameAliases": [
+        "DOOM: The Dark Ages"
+      ]
+    },
+    {
+      "id": "dragon-age-inquisition-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "龙腾世纪：审判",
+      "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "author": "Voosh",
+      "links": [
+        "https://www.nexusmods.com/dragonageinquisition/mods/4286",
+        "https://clshortfuse.github.io/renodx/renodx-dai.addon64"
+      ],
+      "gameAliases": [
+        "Dragon Age™ Inquisition",
+        "Dragon Age Inquisition",
+        "龙之纪元：审判"
+      ]
+    },
+    {
+      "id": "dragon-s-dogma-2-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "龙之信条2",
+      "title": "RenoDX HDR",
+      "author": "OopyDoopy (Jon)",
+      "links": [
+        "https://oopydoopy.github.io/renodx/renodx-dragonsdogma2.addon64"
+      ],
+      "gameAliases": [
+        "Dragon's Dogma 2"
+      ]
+    },
+    {
+      "id": "dragon-quest-xi-echoes-of-an-elusive-age-original-and-de-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "勇者斗恶龙XI S 寻觅逝去的时光",
+      "title": "RenoDX HDR",
+      "author": "My Name",
+      "links": [
+        "https://danaforever.github.io/renodx/renodx-dragonquest-ue.addon64"
+      ],
+      "gameAliases": [
+        "DRAGON QUEST® XI: Echoes of an Elusive Age™ (Original & DE)",
+        "DRAGON QUEST XI: Echoes of an Elusive Age (Original & DE)",
+        "DRAGON QUEST XI: Echoes of an Elusive Age"
+      ]
+    },
+    {
+      "id": "dragon-ball-sparking-zero-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "七龙珠 电光炸裂！ZERO",
+      "title": "RenoDX - HDR Fix - Tonemap - Color Grade",
+      "author": "Ritsu",
+      "links": [
+        "https://www.nexusmods.com/dragonballsparkingzero/mods/512",
+        "https://mohannedelfatih.github.io/renodx/renodx-dbzspark.addon64"
+      ],
+      "gameAliases": [
+        "DRAGON BALL: Sparking! ZERO"
+      ]
+    },
+    {
+      "id": "dying-light-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "消逝的光芒",
+      "title": "RenoDX - HDR - Color Grade",
+      "author": "Musa",
+      "links": [
+        "https://www.nexusmods.com/dyinglight/mods/1195",
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-dyinglight.addon64"
+      ],
+      "gameAliases": [
+        "Dying Light",
+        "Dying Light 1",
+        "消逝的光芒1"
+      ]
+    },
+    {
+      "id": "dying-light-the-beast-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "消逝的光芒：困兽",
+      "title": "RenoDX - HDR Fixes and Enhancements - Color Grade - Effects for Dying Light The Beast",
+      "author": "Musa & Pumbo & Miru97",
+      "links": [
+        "https://www.nexusmods.com/dyinglightthebeast/mods/395",
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-dyinglightthebeast.addon64"
+      ],
+      "gameAliases": [
+        "Dying Light: The Beast"
+      ]
+    },
+    {
+      "id": "elden-ring-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "艾尔登法环",
+      "title": "RenoDX HDR",
+      "author": "Ritsu",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-fromsoft_engine.addon64"
+      ],
+      "gameAliases": [
+        "ELDEN RING"
+      ]
+    },
+    {
+      "id": "elden-ring-nightreign-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "艾尔登法环 黑夜君临",
+      "title": "RenoDX HDR",
+      "author": "Ritsu",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-fromsoft_engine.addon64"
+      ],
+      "gameAliases": [
+        "ELDEN RING NIGHTREIGN"
+      ]
+    },
+    {
+      "id": "fallout-4-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "辐射4",
+      "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "author": "ShortFuse",
+      "links": [
+        "https://www.nexusmods.com/fallout4/mods/81123",
+        "https://clshortfuse.github.io/renodx/renodx-fallout4.addon64"
+      ],
+      "gameAliases": [
+        "Fallout 4",
+        "FO4"
+      ]
+    },
+    {
+      "id": "fallout-76-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "辐射76",
+      "title": "RenoDX - HDR Mod",
+      "author": "Musa & ShortFuse",
+      "links": [
+        "https://www.nexusmods.com/fallout76/mods/2559/",
+        "https://clshortfuse.github.io/renodx/renodx-fallout76.addon64"
+      ],
+      "gameAliases": [
+        "Fallout 76"
+      ]
+    },
+    {
+      "id": "far-cry-2-dx10-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "孤岛惊魂2",
+      "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "author": "Voosh",
+      "links": [
+        "https://www.nexusmods.com/farcry2/mods/350",
+        "https://clshortfuse.github.io/renodx/renodx-duniaengine.addon32"
+      ],
+      "gameAliases": [
+        "Far Cry® 2 (DX10)",
+        "Far Cry 2 (DX10)",
+        "Far Cry 2"
+      ]
+    },
+    {
+      "id": "far-cry-3-dx11-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "孤岛惊魂3",
+      "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "author": "Voosh",
+      "links": [
+        "https://www.nexusmods.com/farcry3/mods/354",
+        "https://clshortfuse.github.io/renodx/renodx-duniaengine.addon32"
+      ],
+      "gameAliases": [
+        "Far Cry® 3 (DX11)",
+        "Far Cry 3 (DX11)",
+        "Far Cry 3"
+      ]
+    },
+    {
+      "id": "far-cry-5-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "孤岛惊魂5",
+      "title": "RenoDX HDR",
+      "author": "Musa",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-farcry5.addon64"
+      ],
+      "gameAliases": [
+        "Far Cry® 5",
+        "Far Cry 5"
+      ]
+    },
+    {
+      "id": "far-cry-6-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "孤岛惊魂6",
+      "title": "RenoDX - HDR Fix - Tonemap - for Far Cry 6",
+      "author": "Musa",
+      "links": [
+        "https://www.nexusmods.com/farcry6/mods/103",
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-farcry6.addon64"
+      ],
+      "gameAliases": [
+        "Far Cry® 6",
+        "Far Cry 6"
+      ]
+    },
+    {
+      "id": "far-cry-primal-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "孤岛惊魂：原始杀戮",
+      "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "author": "Voosh",
+      "links": [
+        "https://www.nexusmods.com/farcryprimal/mods/28"
+      ],
+      "gameAliases": [
+        "Far Cry® Primal",
+        "Far Cry Primal"
+      ]
+    },
+    {
+      "id": "farming-simulator-25-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "模拟农场25",
+      "title": "RenoDX - Graphics Overhaul - Tone Mapping Lighting Overhaul Plus",
+      "author": "ToadintheHole",
+      "links": [
+        "https://www.nexusmods.com/farmingsimulator25/mods/230"
+      ],
+      "gameAliases": [
+        "Farming Simulator 25"
+      ]
+    },
+    {
+      "id": "final-fantasy-vii-rebirth-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "最终幻想VII 重生",
+      "title": "RenoDX HDR",
+      "author": "Ritsu, & ShortFuse",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-ff7rebirth.addon64"
+      ],
+      "gameAliases": [
+        "FINAL FANTASY VII REBIRTH",
+        "Final Fantasy VII Rebirth"
+      ]
+    },
+    {
+      "id": "final-fantasy-vii-remake-intergrade-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "最终幻想VII 重制版 INTERGRADE",
+      "title": "RenoDX HDR",
+      "author": "ShortFuse",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-ff7remake.addon64"
+      ],
+      "gameAliases": [
+        "FINAL FANTASY VII REMAKE INTERGRADE",
+        "Final Fantasy VII Remake Intergrade"
+      ]
+    },
+    {
+      "id": "final-fantasy-x-x-2-hd-remaster-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "最终幻想X/X-2 HD 重制版",
+      "title": "RenoDX HDR",
+      "author": "ShortFuse",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-ffx.addon32"
+      ],
+      "gameAliases": [
+        "FINAL FANTASY X/X-2 HD Remaster"
+      ]
+    },
+    {
+      "id": "final-fantasy-xiv-online-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "最终幻想XIV：新生之境",
+      "title": "RenoDX - Native HDR for FFXIV",
+      "author": "Ersh & Pumbo & Maple",
+      "links": [
+        "https://www.nexusmods.com/finalfantasy14/mods/2326",
+        "https://clshortfuse.github.io/renodx/renodx-ffxiv.addon64"
+      ],
+      "gameAliases": [
+        "FINAL FANTASY XIV Online",
+        "Final Fantasy XIV: A Realm Reborn"
+      ]
+    },
+    {
+      "id": "final-fantasy-xv-windows-edition-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "最终幻想15",
+      "title": "RenoDX HDR",
+      "author": "My Name",
+      "links": [
+        "https://danaforever.github.io/renodx/renodx-ffxv.addon64"
+      ],
+      "gameAliases": [
+        "最终幻想15 WINDOWS EDITION",
+        "FINAL FANTASY XV WINDOWS EDITION"
+      ]
+    },
+    {
+      "id": "forza-horizon-6-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "极限竞速：地平线 6",
+      "title": "RenoDX HDR",
+      "author": "OopyDoopy (Jon)",
+      "links": [
+        "https://oopydoopy.github.io/renodx/renodx-forzahorizon6.addon64"
+      ],
+      "gameAliases": [
+        "Forza Horizon 6"
+      ]
+    },
+    {
+      "id": "gears-of-war-redux-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "战争机器：粉丝重制版",
+      "title": "RenoDX HDR",
+      "author": "Lego Liam Neeson",
+      "links": [
+        "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-gearsofwarredux.addon64"
+      ],
+      "gameAliases": [
+        "Gears of War: Redux"
+      ]
+    },
+    {
+      "id": "gears-of-war-4-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "战争机器4",
+      "title": "RenoDX GearsofWar4",
+      "author": "Lego Liam Neeson",
+      "links": [
+        "https://www.nexusmods.com/gearsofwar4/mods/1"
+      ],
+      "gameAliases": [
+        "Gears of War 4"
+      ]
+    },
+    {
+      "id": "gears-5-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "战争机器5",
+      "title": "RenoDX HDR",
+      "author": "Lego Liam Neeson",
+      "links": [
+        "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-gears5.addon64"
+      ],
+      "gameAliases": [
+        "Gears 5"
+      ]
+    },
+    {
+      "id": "gears-tactics-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "战争机器：战术小队",
+      "title": "RenoDX HDR",
+      "author": "Lego Liam Neeson",
+      "links": [
+        "https://github.com/clshortfuse/renodx/wiki/Mods#list",
+        "https://discord.com/invite/renodx"
+      ],
+      "gameAliases": [
+        "Gears Tactics"
+      ],
+      "discordOnly": true
+    },
+    {
+      "id": "gears-of-war-reloaded-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "战争机器：重装上阵",
+      "title": "RenoDX HDR",
+      "author": "Lego Liam Neeson",
+      "links": [
+        "https://github.com/clshortfuse/renodx/wiki/Mods#list",
+        "https://discord.com/invite/renodx"
+      ],
+      "gameAliases": [
+        "Gears of War: Reloaded"
+      ],
+      "discordOnly": true
+    },
+    {
+      "id": "girls-frontline-2-exilium-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "少女前线2：追放",
+      "title": "RenoDX - HDR - Bloom - PostFX - Color Grade for GIRLS' FRONTLINE 2",
+      "author": "Bit Viper",
+      "links": [
+        "https://www.nexusmods.com/girlsfrontline2exilium/mods/7"
+      ],
+      "gameAliases": [
+        "GIRLS' FRONTLINE 2: EXILIUM"
+      ]
+    },
+    {
+      "id": "ghost-of-tsushima-director-s-cut-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "对马岛之魂 导演剪辑版",
+      "title": "RenoDX - HDR fixes and enhancements - Color Grade - Effects",
+      "author": "Hartapfel",
+      "links": [
+        "https://www.nexusmods.com/ghostoftsushima/mods/886",
+        "https://github.com/hartapfel/renodx/releases/download/gotsushima-snapshot/renodx-gotsushima.addon64"
+      ],
+      "gameAliases": [
+        "Ghost of Tsushima DIRECTOR'S CUT",
+        "Ghost of Tsushima Director's Cut"
+      ]
+    },
+    {
+      "id": "ghostwire-tokyo-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "幽灵线：东京",
+      "title": "RenoDX - HDR Fix for Ghostwire Tokyo",
+      "author": "Musa",
+      "links": [
+        "https://www.nexusmods.com/ghostwiretokyo/mods/44",
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-ghostwiretokyo.addon64"
+      ],
+      "gameAliases": [
+        "Ghostwire: Tokyo"
+      ]
+    },
+    {
+      "id": "go-mecha-ball-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "进击的机甲球",
+      "title": "RenoDX HDR",
+      "author": "Akuru",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-gomechaball.addon64"
+      ],
+      "gameAliases": [
+        "Go Mecha Ball"
+      ]
+    },
+    {
+      "id": "god-of-war-2018-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "战神（2018）",
+      "title": "RenoDX HDR",
+      "author": "Musa",
+      "links": [
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-gow2018.addon64"
+      ],
+      "gameAliases": [
+        "God of War (2018)",
+        "God of War",
+        "GOW"
+      ]
+    },
+    {
+      "id": "god-of-war-ragnarok-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "战神：诸神黄昏",
+      "title": "RenoDX - HDR Fix - Tonemap - for God of War Ragnarok",
+      "author": "Musa",
+      "links": [
+        "https://www.nexusmods.com/godofwarragnarok/mods/144",
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-gowragnarok.addon64"
+      ],
+      "gameAliases": [
+        "God of War Ragnarök"
+      ]
+    },
+    {
+      "id": "granblue-fantasy-relink-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "碧蓝幻想：Relink",
+      "title": "RenoDX HDR",
+      "author": "Akuru",
+      "links": [
+        "https://akuru-q.github.io/renodx/renodx-gbfrelink.addon64"
+      ],
+      "gameAliases": [
+        "Granblue Fantasy: Relink"
+      ]
+    },
+    {
+      "id": "grand-theft-auto-v-enhanced-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "侠盗猎车手V 增强版",
+      "title": "RenoDX HDR",
+      "author": "ShortFuse & Musa",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-gtav-enhanced.addon64"
+      ],
+      "gameAliases": [
+        "Grand Theft Auto V Enhanced"
+      ]
+    },
+    {
+      "id": "greedfall-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "贪婪之秋",
+      "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "author": "Voosh",
+      "links": [
+        "https://www.nexusmods.com/greedfall/mods/195",
+        "https://clshortfuse.github.io/renodx/renodx-greedfall.addon64"
+      ],
+      "gameAliases": [
+        "GreedFall"
+      ]
+    },
+    {
+      "id": "greedfall-the-dying-world-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "贪婪之秋：垂死世界",
+      "title": "RenoDX HDR",
+      "author": "RankFTW",
+      "links": [
+        "https://github.com/RankFTW/renodx/releases/download/snapshot/renodx-greedfall2.addon64"
+      ],
+      "gameAliases": [
+        "GreedFall: The Dying World"
+      ]
+    },
+    {
+      "id": "grim-dawn-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "恐怖黎明",
+      "title": "RenoDX HDR",
+      "author": "OopyDoopy (Jon)",
+      "links": [
+        "https://oopydoopy.github.io/renodx/renodx-grimdawn.addon64"
+      ],
+      "gameAliases": [
+        "Grim Dawn"
+      ]
+    },
+    {
+      "id": "hard-reset-redux-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "绝境重启：归来",
+      "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "author": "Voosh",
+      "links": [
+        "https://www.nexusmods.com/shadowwarrior2/mods/7",
+        "https://clshortfuse.github.io/renodx/renodx-roadhogengine.addon64"
+      ],
+      "gameAliases": [
+        "Hard Reset Redux"
+      ]
+    },
+    {
+      "id": "helldivers-2-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "绝地潜兵2",
+      "title": "RenoDX HDR",
+      "author": "OopyDoopy (Jon)",
+      "links": [
+        "https://oopydoopy.github.io/renodx/renodx-helldivers2.addon64"
+      ],
+      "gameAliases": [
+        "HELLDIVERS™ 2",
+        "Helldivers 2",
+        "HELLDIVERS 2"
+      ]
+    },
+    {
+      "id": "hitman-world-of-assassination-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "杀手暗杀世界",
+      "title": "RenoDX - HDR Fixes and Enhancements for HITMAN World of Assassination",
+      "author": "Musa",
+      "links": [
+        "https://www.nexusmods.com/hitman3/mods/1002",
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-hitmanwoa.addon64"
+      ],
+      "gameAliases": [
+        "HITMAN World of Assassination",
+        "杀手：暗杀世界",
+        "HITMAN暗杀世界"
+      ]
+    },
+    {
+      "id": "hollow-knight-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "空洞骑士",
+      "title": "RenoDX HDR",
+      "author": "ShortFuse",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-hollowknight.addon64"
+      ],
+      "gameAliases": [
+        "Hollow Knight"
+      ]
+    },
+    {
+      "id": "hollow-knight-silksong-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "空洞骑士：丝之歌",
+      "title": "RenoDX HDR",
+      "author": "ShortFuse",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-hollowknight-silksong.addon64"
+      ],
+      "gameAliases": [
+        "Hollow Knight: Silksong"
+      ]
+    },
+    {
+      "id": "horizon-forbidden-west-complete-edition-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "地平线：西之绝境",
+      "title": "RenoDX - Native HDR Fix - Color Grade - Effects",
+      "author": "DristoforColumb",
+      "links": [
+        "https://www.nexusmods.com/horizonforbiddenwest/mods/212",
+        "https://github.com/jhi721/renodx/releases/download/snapshot/renodx-horizonzdr-fwce.addon64"
+      ],
+      "gameAliases": [
+        "Horizon Forbidden West™ Complete Edition",
+        "Horizon Forbidden West Complete Edition"
+      ]
+    },
+    {
+      "id": "horizon-zero-dawn-complete-edition-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "地平线：零之曙光 完整版",
+      "title": "RenoDX - Native HDR Fix - Color Grade - Effects",
+      "author": "DristoforColumb",
+      "links": [
+        "https://www.nexusmods.com/horizonzerodawn/mods/360",
+        "https://github.com/jhi721/renodx/releases/download/snapshot/renodx-horizonzerodawnce.addon64"
+      ],
+      "gameAliases": [
+        "Horizon Zero Dawn™ Complete Edition",
+        "Horizon Zero Dawn Complete Edition"
+      ]
+    },
+    {
+      "id": "horizon-zero-dawn-remastered-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "地平线：零之曙光 重制版",
+      "title": "RenoDX - Native HDR Fix - Color Grade - Effects",
+      "author": "DristoforColumb",
+      "links": [
+        "https://www.nexusmods.com/horizonzerodawnremastered/mods/48",
+        "https://github.com/jhi721/renodx/releases/download/snapshot/renodx-horizonzdr-fwce.addon64"
+      ],
+      "gameAliases": [
+        "Horizon Zero Dawn™ Remastered",
+        "Horizon Zero Dawn Remastered"
+      ]
+    },
+    {
+      "id": "james-cameron-s-avatar-the-game-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "阿凡达",
+      "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "author": "Voosh",
+      "links": [
+        "https://www.nexusmods.com/farcry2/mods/350",
+        "https://clshortfuse.github.io/renodx/renodx-duniaengine.addon32"
+      ],
+      "gameAliases": [
+        "James Cameron’s Avatar™: The Game",
+        "James Cameron's Avatar: The Game",
+        "James Cameron’s Avatar: The Game"
+      ]
+    },
+    {
+      "id": "journey-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "风之旅人",
+      "title": "RenoDX HDR",
+      "author": "Steve161803",
+      "links": [
+        "https://github.com/steve161803/renodx/releases/download/snapshot/renodx-journey.addon64"
+      ],
+      "gameAliases": [
+        "Journey"
+      ]
+    },
+    {
+      "id": "just-cause-4-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "正当防卫4",
+      "title": "RenoDX HDR",
+      "author": "ShortFuse",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-justcause4.addon64"
+      ],
+      "gameAliases": [
+        "Just Cause 4"
+      ]
+    },
+    {
+      "id": "karma-the-dark-world-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "黑暗世界：因与果",
+      "title": "RenoDX HDR",
+      "author": "Ritsu",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-karmathedarkworld.addon64"
+      ],
+      "gameAliases": [
+        "KARMA: The Dark World"
+      ]
+    },
+    {
+      "id": "kingdom-come-deliverance-ii-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "天国：拯救2",
+      "title": "RenoDX - HDR - Tonemap - Bloom - Color Grade",
+      "author": "Ritsu",
+      "links": [
+        "https://www.nexusmods.com/kingdomcomedeliverance2/mods/354?",
+        "https://clshortfuse.github.io/renodx/renodx-kingdomcome2.addon64"
+      ],
+      "gameAliases": [
+        "Kingdom Come: Deliverance II",
+        "Kingdom Come Deliverance 2",
+        "KCD2"
+      ]
+    },
+    {
+      "id": "kingdoms-of-amalur-re-reckoning-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "阿玛拉王国：惩罚 重制版",
+      "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "author": "Voosh",
+      "links": [
+        "https://www.nexusmods.com/kingdomsofamalurrereckoning/mods/54/",
+        "https://clshortfuse.github.io/renodx/renodx-koarr.addon32"
+      ],
+      "gameAliases": [
+        "Kingdoms of Amalur: Re-Reckoning"
+      ]
+    },
+    {
+      "id": "lunacid-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "月下之癫",
+      "title": "RenoDX HDR",
+      "author": "OopyDoopy (Jon)",
+      "links": [
+        "https://oopydoopy.github.io/renodx/renodx-lunacid.addon64"
+      ],
+      "gameAliases": [
+        "Lunacid"
+      ]
+    },
+    {
+      "id": "lego-harry-potter-collection-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "乐高哈利·波特合集",
+      "title": "RenoDX - True HDR Mod",
+      "author": "Souperman9",
+      "links": [
+        "https://www.nexusmods.com/legoharrypottercollection/mods/4",
+        "https://souperman9.github.io/renodx/renodx-legohpc.addon64"
+      ],
+      "gameAliases": [
+        "LEGO® Harry Potter™ Collection",
+        "LEGO Harry Potter Collection"
+      ]
+    },
+    {
+      "id": "like-a-dragon-pirate-yakuza-in-hawaii-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "人中之龙８外传：夏威夷海盗",
+      "title": "Native HDR Fix -- RenoDX HDR",
+      "author": "Marat",
+      "links": [
+        "https://www.nexusmods.com/likeadragonpirateyakuzainhawaii/mods/31",
+        "https://marat569.github.io/renodx/renodx-yakuzapirates.addon64"
+      ],
+      "gameAliases": [
+        "人中之龙８外传 Pirates in Hawaii",
+        "Like a Dragon: Pirate Yakuza in Hawaii",
+        "如龙8外传：夏威夷海盗"
+      ]
+    },
+    {
+      "id": "like-a-dragon-gaiden-the-man-who-erased-his-name-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "人中之龙７外传 无名之龙",
+      "title": "Native HDR Fix -- RenoDX HDR",
+      "author": "Marat",
+      "links": [
+        "https://www.nexusmods.com/likeadragonpirateyakuzainhawaii/mods/31",
+        "https://marat569.github.io/renodx/renodx-yakuzapirates.addon64"
+      ],
+      "gameAliases": [
+        "Like a Dragon Gaiden: The Man Who Erased His Name",
+        "人中之龙7外传 无名之龙",
+        "人中之龙7外传 英雄无名"
+      ]
+    },
+    {
+      "id": "like-a-dragon-infinite-wealth-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "人中之龙８",
+      "title": "Native HDR Fix -- RenoDX HDR",
+      "author": "Marat",
+      "links": [
+        "https://www.nexusmods.com/likeadragonpirateyakuzainhawaii/mods/31",
+        "https://marat569.github.io/renodx/renodx-yakuzapirates.addon64"
+      ],
+      "gameAliases": [
+        "Like a Dragon: Infinite Wealth",
+        "人中之龙8",
+        "如龙8"
+      ]
+    },
+    {
+      "id": "lost-planet-extreme-condition-colonies-edition-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "失落的星球：极限状态 - 殖民地版",
+      "title": "RenoDX - HDR Mod",
+      "author": "ShortFuse",
+      "links": [
+        "https://www.nexusmods.com/lostplanetextremeconditioncoloniesedition/mods/2",
+        "https://clshortfuse.github.io/renodx/renodx-lostplanet.addon32"
+      ],
+      "gameAliases": [
+        "Lost Planet: Extreme Condition - Colonies Edition"
+      ]
+    },
+    {
+      "id": "mad-max-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "疯狂的麦克斯",
+      "title": "RenoDX HDR",
+      "author": "Steve161803",
+      "links": [
+        "https://github.com/steve161803/renodx/releases/download/snapshot/renodx-madmax.addon64"
+      ],
+      "gameAliases": [
+        "Mad Max",
+        "疯狂麦克斯"
+      ]
+    },
+    {
+      "id": "mafia-definitive-edition-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "四海兄弟：最终版",
+      "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "author": "Voosh",
+      "links": [
+        "https://www.nexusmods.com/mafiadefinitiveedition/mods/235/",
+        "https://clshortfuse.github.io/renodx/renodx-mafiade.addon64"
+      ],
+      "gameAliases": [
+        "Mafia: Definitive Edition"
+      ]
+    },
+    {
+      "id": "marvel-s-guardians-of-the-galaxy-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "漫威银河护卫队",
+      "title": "RenoDX - Better HDR - DLSS Ray Reconstruction - Better Ray Tracing - and more",
+      "author": "Ostad",
+      "links": [
+        "https://www.nexusmods.com/marvelsguardiansofthegalaxy/mods/15"
+      ],
+      "gameAliases": [
+        "Marvel's Guardians Of The Galaxy"
+      ]
+    },
+    {
+      "id": "marvel-s-spider-man-2-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "漫威蜘蛛侠2",
+      "title": "RenoDX - HDR Fix - Color Grade - Effects",
+      "author": "Hartapfel",
+      "links": [
+        "https://www.nexusmods.com/marvelsspiderman2/mods/3256",
+        "https://github.com/hartapfel/renodx/releases/download/spiderman2-snapshot/renodx-spiderman2.addon64"
+      ],
+      "gameAliases": [
+        "Marvel's Spider-Man 2"
+      ]
+    },
+    {
+      "id": "marvel-s-spider-man-miles-morales-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "漫威蜘蛛侠：迈尔斯·莫拉莱斯",
+      "title": "RenoDX - HDR Fix - Color Grade - Effects",
+      "author": "Hartapfel",
+      "links": [
+        "https://www.nexusmods.com/spidermanmilesmorales/mods/891",
+        "https://github.com/hartapfel/renodx/releases/download/spiderman-remastered-miles-morales-snapshot/renodx-spiderman_2018_miles.addon64"
+      ],
+      "gameAliases": [
+        "Marvel's Spider-Man: Miles Morales"
+      ]
+    },
+    {
+      "id": "marvel-s-spider-man-remastered-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "漫威蜘蛛侠 重制版",
+      "title": "RenoDX - HDR Fix - Color Grade - Effects",
+      "author": "Hartapfel",
+      "links": [
+        "https://www.nexusmods.com/marvelsspidermanremastered/mods/6501",
+        "https://github.com/hartapfel/renodx/releases/download/spiderman-remastered-miles-morales-snapshot/renodx-spiderman_2018_miles.addon64"
+      ],
+      "gameAliases": [
+        "Marvel's Spider-Man Remastered"
+      ]
+    },
+    {
+      "id": "mass-effect-andromeda-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "质量效应：仙女座",
+      "title": "RenoDX - Native HDR Fix - Color Grade - Effects",
+      "author": "DristoforColumb",
+      "links": [
+        "https://www.nexusmods.com/masseffectandromeda/mods/1348",
+        "https://github.com/jhi721/renodx/releases/download/snapshot/renodx-masseffectandromeda.addon64"
+      ],
+      "gameAliases": [
+        "Mass Effect™: Andromeda",
+        "Mass Effect: Andromeda"
+      ]
+    },
+    {
+      "id": "mass-effect-legendary-edition-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "质量效应：传奇版",
+      "title": "RenoDX HDR",
+      "author": "ShortFuse & DristoforColumb",
+      "links": [
+        "https://github.com/jhi721/renodx/releases/download/snapshot/renodx-masseffectle.addon64"
+      ],
+      "gameAliases": [
+        "Mass Effect™ Legendary Edition",
+        "Mass Effect Legendary Edition",
+        "Mass Effect LE",
+        "MELE"
+      ]
+    },
+    {
+      "id": "metaphor-refantazio-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "暗喻幻想：ReFantazio",
+      "title": "RenoDX - HDR Mod - Color Grade",
+      "author": "Ritsu",
+      "links": [
+        "https://www.nexusmods.com/metaphorrefantazio/mods/50",
+        "https://mohannedelfatih.github.io/renodx/renodx-metaphorrefantazio.addon64"
+      ],
+      "gameAliases": [
+        "Metaphor: ReFantazio"
+      ]
+    },
+    {
+      "id": "metro-exodus-enhanced-edition-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "地铁：离乡 增强版",
+      "title": "RenoDX HDR",
+      "author": "OopyDoopy (Jon)",
+      "links": [
+        "https://oopydoopy.github.io/renodx/renodx-metroexodus.addon64"
+      ],
+      "gameAliases": [
+        "Metro Exodus Enhanced Edition",
+        "Metro: Exodus",
+        "Metro Exodus",
+        "地铁：离去 增强版"
+      ]
+    },
+    {
+      "id": "metal-gear-solid-snake-eater-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "潜龙谍影Δ：食蛇者",
+      "title": "RenoDX HDR",
+      "author": "Ritsu",
+      "links": [
+        "https://github.com/clshortfuse/renodx/releases/download/snapshot/renodx-mgsdelta.addon64"
+      ],
+      "gameAliases": [
+        "METAL GEAR SOLID Δ: SNAKE EATER",
+        "Metal Gear Solid Δ: Snake Eater"
+      ]
+    },
+    {
+      "id": "microsoft-flight-simulator-2024-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "微软模拟飞行2024",
+      "title": "RenoDX HDR",
+      "author": "ToadintheHole",
+      "links": [
+        "https://github.com/clshortfuse/renodx/wiki/Mods#list",
+        "https://discord.com/invite/renodx"
+      ],
+      "gameAliases": [
+        "Microsoft Flight Simulator 2024"
+      ],
+      "discordOnly": true
+    },
+    {
+      "id": "middle-earth-shadow-of-war-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "中土世界：战争之影",
+      "title": "RenoDX - HDR Fix - Tonemap - Color Grade",
+      "author": "Musa",
+      "links": [
+        "https://www.nexusmods.com/middleearthshadowofwar/mods/130?tab=description",
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-shadowofwar.addon64"
+      ],
+      "gameAliases": [
+        "Middle-earth™: Shadow of War™",
+        "Middle-earth: Shadow of War"
+      ]
+    },
+    {
+      "id": "mirror-s-edge-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "镜之边缘",
+      "title": "RenoDX - Native HDR for Mirror's Edge",
+      "author": "XgarhontX",
+      "links": [
+        "https://www.nexusmods.com/mirrorsedge/mods/24"
+      ],
+      "gameAliases": [
+        "Mirror's Edge"
+      ]
+    },
+    {
+      "id": "monster-hunter-generations-ultimate-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "怪物猎人 双十字",
+      "title": "RenoDX HDR",
+      "author": "Souperman9",
+      "links": [
+        "https://gamebanana.com/mods/682838",
+        "https://souperman9.github.io/renodx/renodx-mhgu.addon64"
+      ],
+      "gameAliases": [
+        "怪物猎人XX",
+        "Monster Hunter Generations Ultimate"
+      ]
+    },
+    {
+      "id": "monster-hunter-rise-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "怪物猎人：崛起",
+      "title": "RenoDX HDR",
+      "author": "Izueh",
+      "links": [
+        "https://github.com/Izueh/renodx/releases/download/snapshot/renodx-mhrise.addon64"
+      ],
+      "gameAliases": [
+        "MONSTER HUNTER RISE"
+      ]
+    },
+    {
+      "id": "monster-hunter-wilds-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "怪物猎人：荒野",
+      "title": "RenoDX - Tonemapping Overhaul - Color Grading Suite - SDR and HDR Support",
+      "author": "Ritsu & OopyDoopy (Jon)",
+      "links": [
+        "https://www.nexusmods.com/monsterhunterwilds/mods/202?tab=description",
+        "https://github.com/OopyDoopy/renodx/releases/download/snapshot/renodx-mhwilds.addon64"
+      ],
+      "gameAliases": [
+        "Monster Hunter Wilds",
+        "Monster Hunter: Wilds",
+        "MH Wilds"
+      ]
+    },
+    {
+      "id": "monster-hunter-world-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "怪物猎人：世界",
+      "title": "RenoDX - Native HDR Fix -- Color Grading Suite",
+      "author": "OopyDoopy (Jon)",
+      "links": [
+        "https://www.nexusmods.com/monsterhunterworld/mods/8395",
+        "https://oopydoopy.github.io/renodx/renodx-mhworld.addon64"
+      ],
+      "gameAliases": [
+        "Monster Hunter: World",
+        "Monster Hunter World: Iceborne",
+        "怪物猎人世界：冰原",
+        "MHW",
+        "MHWI"
+      ]
+    },
+    {
+      "id": "need-for-speed-most-wanted-2005-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "极品飞车9：最高通缉",
+      "title": "RenoDX HDR",
+      "author": "CommandGenius",
+      "links": [
+        "https://github.com/CommandGenius/renodx/releases/download/nightly-20261008/renodx-nfsmw05.addon32"
+      ],
+      "gameAliases": [
+        "Need for Speed™ Most Wanted (2005)",
+        "Need for Speed Most Wanted (2005)",
+        "Need for Speed Most Wanted"
+      ]
+    },
+    {
+      "id": "need-for-speed-the-run-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "极品飞车：亡命狂飙",
+      "title": "RenoDX - Native HDR for Need for Speed The Run",
+      "author": "XgarhontX",
+      "links": [
+        "https://www.nexusmods.com/needforspeedtherun/mods/2"
+      ],
+      "gameAliases": [
+        "Need for Speed™ The Run",
+        "Need for Speed The Run"
+      ]
+    },
+    {
+      "id": "need-for-speed-most-wanted-2012-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "极品飞车17：最高通缉",
+      "title": "RenoDX - Native HDR for Need For Speed Most Wanted 2012",
+      "author": "XgarhontX",
+      "links": [
+        "https://www.nexusmods.com/needforspeedmostwanted2012/mods/90"
+      ],
+      "gameAliases": [
+        "Need for Speed™ Most Wanted (2012)",
+        "Need for Speed Most Wanted (2012)",
+        "Need for Speed Most Wanted"
+      ]
+    },
+    {
+      "id": "need-for-speed-2016-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "极品飞车19",
+      "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "author": "Voosh",
+      "links": [
+        "https://www.nexusmods.com/needforspeed2016/mods/97",
+        "https://clshortfuse.github.io/renodx/renodx-nfs16.addon64"
+      ],
+      "gameAliases": [
+        "Need for Speed™ (2016)",
+        "Need for Speed (2016)",
+        "Need for Speed"
+      ]
+    },
+    {
+      "id": "ninja-gaiden-4-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "忍者龙剑传4",
+      "title": "RenoDX HDR",
+      "author": "Ritsu",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-ninjagaiden4.addon64"
+      ],
+      "gameAliases": [
+        "Ninja Gaiden 4"
+      ]
+    },
+    {
+      "id": "ninja-gaiden-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "忍者龙剑传Σ",
+      "title": "RenoDX HDR",
+      "author": "Akuru",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-ngsigma.addon64"
+      ],
+      "gameAliases": [
+        "NINJA GAIDEN Σ"
+      ]
+    },
+    {
+      "id": "nioh-3-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "仁王３",
+      "title": "RenoDX HDR",
+      "author": "Ritsu",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-nioh3.addon64"
+      ],
+      "gameAliases": [
+        "Nioh 3"
+      ]
+    },
+    {
+      "id": "no-man-s-sky-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "无人深空",
+      "title": "RenoDX - Tonemapping Overhaul - SDR and HDR Support - Color Grading Suite",
+      "author": "OopyDoopy (Jon)",
+      "links": [
+        "https://www.nexusmods.com/nomanssky/mods/4061"
+      ],
+      "gameAliases": [
+        "No Man's Sky 无人深空",
+        "No Man's Sky"
+      ]
+    },
+    {
+      "id": "onimusha-way-of-the-sword-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "鬼武者：剑之道",
+      "title": "RenoDX HDR",
+      "author": "Musa",
+      "links": [
+        "https://mqhaji.github.io/renodx/renodx-onimusha-wots.addon64"
+      ],
+      "gameAliases": [
+        "Onimusha: Way of the Sword",
+        "Onimusha Way of the Sword"
+      ]
+    },
+    {
+      "id": "opus-echo-of-starsong-full-bloom-edition-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "OPUS：龙脉常歌 - 最终版",
+      "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "author": "Talos",
+      "links": [
+        "https://www.nexusmods.com/opusechoofstarsongfullbloomedition/mods/1",
+        "https://github.com/clshortfuse/renodx/releases/download/snapshot/renodx-opus-eos.addon64"
+      ],
+      "gameAliases": [
+        "OPUS: Echo of Starsong - Full Bloom Edition"
+      ]
+    },
+    {
+      "id": "ori-and-the-will-of-the-wisps-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "精灵与萤火意志",
+      "title": "RenoDX - HDR Fix - Tonemap - Color Grade",
+      "author": "Musa",
+      "links": [
+        "https://www.nexusmods.com/oriandthewillofthewisps/mods/4",
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-ori2.addon64"
+      ],
+      "gameAliases": [
+        "Ori and the Will of the Wisps"
+      ]
+    },
+    {
+      "id": "the-outer-worlds-2-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "天外世界2",
+      "title": "RenoDX - HDR Fix - Tonemap - Color Grade",
+      "author": "Ritsu",
+      "links": [
+        "https://www.nexusmods.com/theouterworlds2/mods/77"
+      ],
+      "gameAliases": [
+        "The Outer Worlds 2"
+      ]
+    },
+    {
+      "id": "party-animals-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "猛兽派对",
+      "title": "RenoDX HDR",
+      "author": "OopyDoopy (Jon)",
+      "links": [
+        "https://oopydoopy.github.io/renodx/renodx-partyanimals.addon64"
+      ],
+      "gameAliases": [
+        "Party Animals"
+      ]
+    },
+    {
+      "id": "path-of-exile-2-dx11-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "流放之路2",
+      "title": "RenoDX HDR",
+      "author": "Forge",
+      "links": [
+        "https://sgtforgery.github.io/renodx/renodx-poe2.addon64"
+      ],
+      "gameAliases": [
+        "Path of Exile 2 (DX11)",
+        "Path of Exile 2"
+      ]
+    },
+    {
+      "id": "penny-s-big-breakaway-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "佩妮大逃脱",
+      "title": "RenoDX HDR",
+      "author": "OopyDoopy (Jon)",
+      "links": [
+        "https://oopydoopy.github.io/renodx/renodx-penny.addon64"
+      ],
+      "gameAliases": [
+        "Penny's Big Breakaway"
+      ]
+    },
+    {
+      "id": "persona-5-royal-remake-from-ersh-s-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "女神异闻录5皇家版",
+      "title": "RenoDX HDR",
+      "author": "My Name",
+      "links": [
+        "https://danaforever.github.io/renodx/renodx-p5r.addon64"
+      ],
+      "gameAliases": [
+        "Persona 5 Royal (Remake from Ersh's)"
+      ]
+    },
+    {
+      "id": "prince-of-persia-the-sands-of-time-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "波斯王子：时之砂",
+      "title": "RenoDX - DLSS - Native HDR",
+      "author": "Ostad",
+      "links": [
+        "https://www.nexusmods.com/princeofpersiathesandsoftime/mods/33"
+      ],
+      "gameAliases": [
+        "Prince of Persia: The Sands of Time"
+      ]
+    },
+    {
+      "id": "prince-of-persia-warrior-within-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "波斯王子：武者之心",
+      "title": "RenoDX - DLSS - Native HDR",
+      "author": "Ostad",
+      "links": [
+        "https://www.nexusmods.com/princeofpersiawarriorwithin/mods/66"
+      ],
+      "gameAliases": [
+        "Prince of Persia: Warrior Within",
+        "波斯王子：侍魂无双"
+      ]
+    },
+    {
+      "id": "prince-of-persia-the-two-thrones-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "波斯王子3：王者无双",
+      "title": "RenoDX - DLSS - Native HDR",
+      "author": "Ostad",
+      "links": [
+        "https://www.nexusmods.com/princeofpersiathetwothrones/mods/37"
+      ],
+      "gameAliases": [
+        "Prince of Persia: The Two Thrones"
+      ]
+    },
+    {
+      "id": "red-dead-redemption-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "荒野大镖客：救赎",
+      "title": "RenoDX - HDR Fix for Red Dead Redemption",
+      "author": "Musa",
+      "links": [
+        "https://www.nexusmods.com/reddeadredemption/mods/434"
+      ],
+      "gameAliases": [
+        "Red Dead Redemption"
+      ]
+    },
+    {
+      "id": "red-dead-redemption-2-vulkan-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "荒野大镖客：救赎2",
+      "title": "RenoDX HDR",
+      "author": "Musa",
+      "links": [
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-rdr2vk.addon64"
+      ],
+      "gameAliases": [
+        "Red Dead Redemption 2 (Vulkan)"
+      ]
+    },
+    {
+      "id": "remember-me-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "勿忘我",
+      "title": "RenoDX HDR",
+      "author": "Steve161803",
+      "links": [
+        "https://github.com/steve161803/renodx/releases/download/snapshot/renodx-rememberme.addon32"
+      ],
+      "gameAliases": [
+        "Remember Me"
+      ]
+    },
+    {
+      "id": "resident-evil-2-remake-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "生化危机2：重制版",
+      "title": "RenoDX - HDR Black Floor and Tonemap fix for Resident Evil 2 (DX12 RT version only)",
+      "author": "Musa",
+      "links": [
+        "https://www.nexusmods.com/residentevil22019/mods/1644",
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-re7-2r-3r-village.addon64"
+      ],
+      "gameAliases": [
+        "Resident Evil 2 (Remake)",
+        "Resident Evil 2 (2019)",
+        "Resident Evil 2 Remake",
+        "RE2R",
+        "RE2"
+      ]
+    },
+    {
+      "id": "resident-evil-3-remake-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "生化危机3：重制版",
+      "title": "RenoDX - HDR Black Floor - Tonemap - PQ fix for Resident Evil 3 (DX12 RT version only)",
+      "author": "Musa",
+      "links": [
+        "https://www.nexusmods.com/residentevil32020/mods/998",
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-re7-2r-3r-village.addon64"
+      ],
+      "gameAliases": [
+        "Resident Evil 3 (Remake)"
+      ]
+    },
+    {
+      "id": "resident-evil-4-remake-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "生化危机4：重制版",
+      "title": "RenoDX - HDR Fix - Tonemap - Gamma for Resident Evil 4",
+      "author": "Musa",
+      "links": [
+        "https://www.nexusmods.com/residentevil42023/mods/3511",
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-re4remake.addon64"
+      ],
+      "gameAliases": [
+        "Resident Evil 4 (Remake)",
+        "Resident Evil 4 (2023)",
+        "Resident Evil 4 Remake",
+        "RE4R",
+        "RE4"
+      ]
+    },
+    {
+      "id": "resident-evil-6-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "生化危机6",
+      "title": "RenoDX HDR",
+      "author": "Lego Liam Neeson",
+      "links": [
+        "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-residentevil6.addon32"
+      ],
+      "gameAliases": [
+        "Resident Evil 6"
+      ]
+    },
+    {
+      "id": "resident-evil-7-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "生化危机7",
+      "title": "RenoDX - HDR Black Floor - Tonemap - PQ - LUT fix for Resident Evil 7 (DX12 RT only)",
+      "author": "Musa",
+      "links": [
+        "https://www.nexusmods.com/residentevil7/mods/152",
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-re7-2r-3r-village.addon64"
+      ],
+      "gameAliases": [
+        "Resident Evil 7"
+      ]
+    },
+    {
+      "id": "resident-evil-requiem-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "生化危机：安魂曲",
+      "title": "RenoDX for Resident Evil Requiem - HDR - Color Grade",
+      "author": "Musa",
+      "links": [
+        "https://www.nexusmods.com/residentevilrequiem/mods/20"
+      ],
+      "gameAliases": [
+        "Resident Evil Requiem",
+        "Resident Evil 9",
+        "生化危机9"
+      ]
+    },
+    {
+      "id": "resident-evil-village-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "生化危机 村庄",
+      "title": "RenoDX - HDR Black Floor - Tonemap - PQ - LUT fix for Resident Evil Village (DX12 only)",
+      "author": "Musa",
+      "links": [
+        "https://www.nexusmods.com/residentevilvillage/mods/490",
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-re7-2r-3r-village.addon64"
+      ],
+      "gameAliases": [
+        "Resident Evil Village",
+        "生化危机8：村庄",
+        "生化危机8"
+      ]
+    },
+    {
+      "id": "resonance-a-plague-tale-legacy-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "共鸣：瘟疫传说传承",
+      "title": "RenoDX - HDR Fix - Color Grade - Effects",
+      "author": "Hartapfel",
+      "links": [
+        "https://www.nexusmods.com/resonanceaplaguetalelegacy/mods/38"
+      ],
+      "gameAliases": [
+        "Resonance: A Plague Tale Legacy"
+      ]
+    },
+    {
+      "id": "revenge-of-the-savage-planet-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "狂野星球复仇记",
+      "title": "RenoDX HDR",
+      "author": "Akuru",
+      "links": [
+        "https://akuru-q.github.io/renodx/renodx-rotsp.addon64"
+      ],
+      "gameAliases": [
+        "Revenge of the Savage Planet"
+      ]
+    },
+    {
+      "id": "rise-of-the-tomb-raider-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "古墓丽影：崛起",
+      "title": "RenoDX HDR",
+      "author": "ShortFuse",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-risetombraider.addon64"
+      ],
+      "gameAliases": [
+        "Rise of the Tomb Raider",
+        "古墓丽影10",
+        "ROTTR"
+      ]
+    },
+    {
+      "id": "robocop-rogue-city-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "机械战警：暴戾都市",
+      "title": "RenoDX HDR",
+      "author": "Musa",
+      "links": [
+        "https://mqhaji.github.io/renodx/renodx-robocop.addon64"
+      ],
+      "gameAliases": [
+        "RoboCop: Rogue City"
+      ]
+    },
+    {
+      "id": "routine-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "月球任务",
+      "title": "RenoDX HDR",
+      "author": "Musa",
+      "links": [
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-routine.addon64"
+      ],
+      "gameAliases": [
+        "ROUTINE"
+      ]
+    },
+    {
+      "id": "saints-row-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "黑道圣徒",
+      "title": "RenoDX HDR",
+      "author": "DristoforColumb",
+      "links": [
+        "https://github.com/jhi721/renodx/releases/download/snapshot/renodx-saintsrow2022.addon64"
+      ],
+      "gameAliases": [
+        "Saints Row"
+      ]
+    },
+    {
+      "id": "sea-of-stars-sunset-edition-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "星之海：日落版",
+      "title": "RenoDX HDR",
+      "author": "ShortFuse",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-seaofstars.addon64"
+      ],
+      "gameAliases": [
+        "Sea of Stars: Sunset Edition"
+      ]
+    },
+    {
+      "id": "sekiro-shadows-die-twice-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "只狼：影逝二度",
+      "title": "RenoDX HDR",
+      "author": "Ritsu",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-fromsoft_engine.addon64"
+      ],
+      "gameAliases": [
+        "Sekiro™: Shadows Die Twice",
+        "Sekiro: Shadows Die Twice",
+        "只狼",
+        "SEKIRO"
+      ]
+    },
+    {
+      "id": "shadow-gambit-the-cursed-crew-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "影子诡局：被诅咒的海盗",
+      "title": "RenoDX HDR",
+      "author": "Akuru",
+      "links": [
+        "https://akuru-q.github.io/renodx/renodx-shadowgambit.addon64"
+      ],
+      "gameAliases": [
+        "Shadow Gambit: The Cursed Crew"
+      ]
+    },
+    {
+      "id": "shadow-of-the-tomb-raider-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "古墓丽影：暗影",
+      "title": "RenoDX HDR",
+      "author": "ShortFuse & Musa",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-shadowtombraider.addon64"
+      ],
+      "gameAliases": [
+        "Shadow of the Tomb Raider",
+        "古墓丽影11",
+        "SOTTR"
+      ]
+    },
+    {
+      "id": "shadow-warrior-2013-and-shadow-warrior-2-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "影子武士 & 影子武士2",
+      "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "author": "Voosh",
+      "links": [
+        "https://www.nexusmods.com/shadowwarrior2/mods/7",
+        "https://clshortfuse.github.io/renodx/renodx-roadhogengine.addon64"
+      ],
+      "gameAliases": [
+        "Shadow Warrior (2013) & Shadow Warrior 2"
+      ]
+    },
+    {
+      "id": "shin-megami-tensei-v-vengeance-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "真·女神转生Ⅴ Vengeance",
+      "title": "RenoDX HDR",
+      "author": "Marat",
+      "links": [
+        "https://marat569.github.io/renodx/renodx-smt5.addon64"
+      ],
+      "gameAliases": [
+        "Shin Megami Tensei V: Vengeance"
+      ]
+    },
+    {
+      "id": "shinobi-art-of-vengeance-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "超级忍 反攻的战击",
+      "title": "RenoDX HDR",
+      "author": "Akuru",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-shinobiaov.addon64"
+      ],
+      "gameAliases": [
+        "SHINOBI: Art of Vengeance"
+      ]
+    },
+    {
+      "id": "silent-hill-2-remake-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "寂静岭2：重制版",
+      "title": "RenoDX -  Black Floor Fix - HDR Tone Mapping Fix - HDR DLSS Frame Generation Fix",
+      "author": "Ersh",
+      "links": [
+        "https://www.nexusmods.com/silenthill2/mods/145",
+        "https://clshortfuse.github.io/renodx/renodx-silenthill2remake.addon64"
+      ],
+      "gameAliases": [
+        "SILENT HILL 2 (Remake)",
+        "Silent Hill 2",
+        "Silent Hill 2 Remake",
+        "寂静岭2重制版"
+      ]
+    },
+    {
+      "id": "silent-hill-f-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "寂静岭f",
+      "title": "RenoDX - HDR Fix for Silent Hill f",
+      "author": "Musa",
+      "links": [
+        "https://www.nexusmods.com/silenthillf/mods/64",
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-silenthillf.addon64"
+      ],
+      "gameAliases": [
+        "SILENT HILL f",
+        "寂静岭 f",
+        "沉默之丘f"
+      ]
+    },
+    {
+      "id": "sniper-elite-4-dx11-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "狙击精英4",
+      "title": "RenoDX HDR",
+      "author": "Akuru",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-sniperelite4.addon64"
+      ],
+      "gameAliases": [
+        "Sniper Elite 4 (DX11)",
+        "Sniper Elite 4"
+      ]
+    },
+    {
+      "id": "sniper-elite-5-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "狙击精英5",
+      "title": "RenoDX - Native HDR - Better AA - Better Post Processing",
+      "author": "Ostad",
+      "links": [
+        "https://www.nexusmods.com/sniperelite5/mods/22"
+      ],
+      "gameAliases": [
+        "Sniper Elite 5"
+      ]
+    },
+    {
+      "id": "sonic-x-shadow-generations-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "索尼克×夏特 世代重启",
+      "title": "RenoDX - Native HDR - Better Image quality - Better Post Processing",
+      "author": "Ostad",
+      "links": [
+        "https://www.nexusmods.com/sonicxshadowgenerations/mods/25"
+      ],
+      "gameAliases": [
+        "SONIC X SHADOW GENERATIONS",
+        "索尼克 X 夏特 世代"
+      ]
+    },
+    {
+      "id": "sons-of-the-forest-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "森林之子",
+      "title": "RenoDX HDR",
+      "author": "Akuru",
+      "links": [
+        "https://akuru-q.github.io/renodx/renodx-sonsoftheforest.addon64"
+      ],
+      "gameAliases": [
+        "Sons of The Forest"
+      ]
+    },
+    {
+      "id": "spec-ops-the-line-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "特殊行动：一线生机",
+      "title": "RenoDX HDR",
+      "author": "Steve161803",
+      "links": [
+        "https://github.com/steve161803/renodx/releases/download/snapshot/renodx-specopstheline.addon32"
+      ],
+      "gameAliases": [
+        "Spec Ops: The Line"
+      ]
+    },
+    {
+      "id": "s-t-a-l-k-e-r-2-heart-of-chornobyl-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "潜行者2：切尔诺贝利之心",
+      "title": "RenoDX HDR",
+      "author": "Ritsu/marat569",
+      "links": [
+        "https://github.com/marat569/renodx/releases/download/snapshot/renodx-ue-extended.addon64"
+      ],
+      "gameAliases": [
+        "S.T.A.L.K.E.R. 2: Heart of Chornobyl"
+      ]
+    },
+    {
+      "id": "steel-seed-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "钢铁之种",
+      "title": "RenoDX HDR",
+      "author": "TheEdmaster87",
+      "links": [
+        "https://github.com/TheEdmaster87/Steel-Seed-RenoDX-HDR/releases/download/v1.0.4/renodx-steelseed.addon64"
+      ],
+      "gameAliases": [
+        "Steel Seed"
+      ]
+    },
+    {
+      "id": "steep-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "极限巅峰",
+      "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "author": "Voosh",
+      "links": [
+        "https://www.nexusmods.com/assassinscreedsyndicate/mods/157"
+      ],
+      "gameAliases": [
+        "Steep"
+      ]
+    },
+    {
+      "id": "starfield-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "星空",
+      "title": "RenoDX HDR",
+      "author": "ShortFuse",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-starfield.addon64"
+      ],
+      "gameAliases": [
+        "Starfield"
+      ]
+    },
+    {
+      "id": "star-wars-jedi-survivor-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "星球大战 绝地：幸存者™",
+      "title": "RenoDX HDR",
+      "author": "Musa",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-jedisurvivor.addon64"
+      ],
+      "gameAliases": [
+        "STAR WARS Jedi: Survivor™",
+        "Star Wars Jedi: Survivor",
+        "STAR WARS Jedi: Survivor"
+      ]
+    },
+    {
+      "id": "star-wars-outlaws-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "星球大战：亡命之徒",
+      "title": "RenoDX HDR",
+      "author": "Musa",
+      "links": [
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-avatarfop-swoutlaws.addon64"
+      ],
+      "gameAliases": [
+        "Star Wars Outlaws"
+      ]
+    },
+    {
+      "id": "street-fighter-6-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "街头霸王6",
+      "title": "RenoDX - HDR - Tonemap - Color Grade",
+      "author": "Ritsu & Bit Viper",
+      "links": [
+        "https://www.nexusmods.com/streetfighter6/mods/2624",
+        "https://clshortfuse.github.io/renodx/renodx-streetfighter6.addon64"
+      ],
+      "gameAliases": [
+        "Street Fighter™ 6",
+        "Street Fighter 6",
+        "快打旋风6"
+      ]
+    },
+    {
+      "id": "sunset-overdrive-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "日落过载",
+      "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "author": "Voosh",
+      "links": [
+        "https://www.nexusmods.com/sunsetoverdrive/mods/8/",
+        "https://clshortfuse.github.io/renodx/renodx-sunsetoverdrive.addon64"
+      ],
+      "gameAliases": [
+        "Sunset Overdrive"
+      ]
+    },
+    {
+      "id": "sword-art-online-alicization-lycoris-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "刀剑神域：彼岸游境",
+      "title": "RenoDX - Native HDR - ReShade Before UI - Exposure Adjustment",
+      "author": "Toru",
+      "links": [
+        "https://www.nexusmods.com/saoalicizationlycoris/mods/5/",
+        "https://github.com/Toru77/renodx/releases/download/snapshot/renodx-sao-alicization.addon64"
+      ],
+      "gameAliases": [
+        "SWORD ART ONLINE Alicization Lycoris"
+      ]
+    },
+    {
+      "id": "tactical-breach-wizards-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "战术突破巫师",
+      "title": "RenoDX HDR",
+      "author": "Ritsu",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-tacticalbreachwizards.addon64"
+      ],
+      "gameAliases": [
+        "Tactical Breach Wizards"
+      ]
+    },
+    {
+      "id": "tales-of-graces-f-remastered-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "美德传奇f：复刻版",
+      "title": "RenoDX - HDR Fix - Tonemap - Color Grade",
+      "author": "Ritsu",
+      "links": [
+        "https://www.nexusmods.com/talesofgracesfremastered/mods/6/",
+        "https://clshortfuse.github.io/renodx/renodx-talesofgracesf.addon64"
+      ],
+      "gameAliases": [
+        "美德传奇f Remastered",
+        "Tales of Graces f Remastered",
+        "圣恩传说f"
+      ]
+    },
+    {
+      "id": "tekken-8-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "铁拳8",
+      "title": "RenoDX - HDR Fix - Character Lighting - Tonemap - Color Grade",
+      "author": "Ritsu",
+      "links": [
+        "https://www.nexusmods.com/tekken8/mods/513",
+        "https://clshortfuse.github.io/renodx/renodx-tekken8.addon64"
+      ],
+      "gameAliases": [
+        "TEKKEN 8",
+        "Tekken 8"
+      ]
+    },
+    {
+      "id": "the-callisto-protocol-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "木卫四协议",
+      "title": "RenoDX HDR",
+      "author": "Musa",
+      "links": [
+        "https://mqhaji.github.io/renodx/renodx-callistoprotocol.addon64"
+      ],
+      "gameAliases": [
+        "The Callisto Protocol"
+      ]
+    },
+    {
+      "id": "the-elder-scrolls-v-skyrim-special-edition-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "上古卷轴5：天际特别版",
+      "title": "RenoDX Skyrim Special Edition",
+      "author": "Lego Liam Neeson",
+      "links": [
+        "https://www.nexusmods.com/skyrimspecialedition/mods/179261",
+        "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-skyrimse.addon64"
+      ],
+      "gameAliases": [
+        "The Elder Scrolls V: Skyrim Special Edition",
+        "Skyrim Anniversary Edition",
+        "天际周年版",
+        "老滚5",
+        "和光汉化",
+        "狮尾圆体",
+        "Skyrim SE",
+        "Skyrim",
+        "SkyUI",
+        "Skyrim Cut Content Restoration",
+        "Dynamic String Distributor",
+        "DSD"
+      ]
+    },
+    {
+      "id": "the-incredible-adventures-of-van-helsing-final-cut-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "范海辛的奇妙冒险：终极剪辑版",
+      "title": "RenoDX HDR",
+      "author": "Voosh",
+      "links": [
+        "https://notvoosh.github.io/renodx/renodx-vanhelsingfinalcut.addon64"
+      ],
+      "gameAliases": [
+        "The Incredible Adventures of Van Helsing: Final Cut"
+      ]
+    },
+    {
+      "id": "the-legend-of-heroes-trails-of-cold-steel-iii-iv-v-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "英雄传说 闪之轨迹III-IV-V",
+      "title": "RenoDX HDR",
+      "author": "My Name",
+      "links": [
+        "https://danaforever.github.io/renodx/renodx-senkiseki.addon64"
+      ],
+      "gameAliases": [
+        "The Legend of Heroes: Trails of Cold Steel (III-IV-V)"
+      ]
+    },
+    {
+      "id": "the-lord-of-the-rings-war-in-the-north-legacy-edition-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "指环王：北方战争 - 传承版",
+      "title": "RenoDX - HDR Mod - Rendering Improvements - Color Grade - Effects",
+      "author": "Hartapfel",
+      "links": [
+        "https://www.nexusmods.com/mods/3?game_id=9856"
+      ],
+      "gameAliases": [
+        "The Lord of the Rings: War in the North™ - Legacy Edition",
+        "The Lord of the Rings: War in the North - Legacy Edition"
+      ]
+    },
+    {
+      "id": "trails-in-the-sky-1st-chapter-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "空之轨迹 the 1st",
+      "title": "RenoDX HDR",
+      "author": "My Name & Akuru",
+      "links": [
+        "https://danaforever.github.io/renodx/renodx-falcomengine.addon64"
+      ],
+      "gameAliases": [
+        "Trails in the Sky 1st Chapter",
+        "空之轨迹第一章"
+      ]
+    },
+    {
+      "id": "the-legend-of-heroes-trails-through-daybreak-i-and-ii-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "英雄传说：黎之轨迹",
+      "title": "RenoDX HDR",
+      "author": "My Name & Marat",
+      "links": [
+        "https://danaforever.github.io/renodx/renodx-falcomengine.addon64"
+      ],
+      "gameAliases": [
+        "The Legend of Heroes: Trails through Daybreak (I & II)",
+        "英雄传说 黎之轨迹"
+      ]
+    },
+    {
+      "id": "the-legend-of-heroes-trails-beyond-the-horizon-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "英雄传说 界之轨迹 -告别塞姆利亚-",
+      "title": "RenoDX HDR",
+      "author": "My Name",
+      "links": [
+        "https://danaforever.github.io/renodx/renodx-falcomengine.addon64"
+      ],
+      "gameAliases": [
+        "The Legend of Heroes: Trails beyond the Horizon"
+      ]
+    },
+    {
+      "id": "the-legend-of-heroes-trails-from-zero-to-azure-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "英雄传说 零之轨迹/碧之轨迹",
+      "title": "RenoDX HDR",
+      "author": "My Name",
+      "links": [
+        "https://danaforever.github.io/renodx/renodx-zerokiseki.addon64"
+      ],
+      "gameAliases": [
+        "The Legend of Heroes: Trails from Zero/to Azure",
+        "英雄传说 零之轨迹",
+        "碧之轨迹",
+        "英雄传说 碧之轨迹"
+      ]
+    },
+    {
+      "id": "the-saboteur-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "破坏者",
+      "title": "RenoDX HDR",
+      "author": "CommandGenius",
+      "links": [
+        "https://github.com/CommandGenius/renodx/releases/download/snapshot/renodx-saboteur.addon32"
+      ],
+      "gameAliases": [
+        "The Saboteur",
+        "太保煞星"
+      ]
+    },
+    {
+      "id": "the-surge-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "迸发",
+      "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "author": "Voosh",
+      "links": [
+        "https://www.nexusmods.com/thesurge/mods/4/",
+        "https://clshortfuse.github.io/renodx/renodx-thesurge.addon64"
+      ],
+      "gameAliases": [
+        "The Surge",
+        "机甲狂潮"
+      ]
+    },
+    {
+      "id": "the-town-of-light-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "光之镇",
+      "title": "RenoDX HDR",
+      "author": "Pumbo & Musa",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-thetownoflight.addon64"
+      ],
+      "gameAliases": [
+        "The Town of Light"
+      ]
+    },
+    {
+      "id": "the-witcher-3-wild-hunt-next-gen-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "巫师3：狂猎",
+      "title": "RenoDX - Tonemapping Overhaul - SDR and HDR support - Color Grading Suite - Post Processing Adjustments",
+      "author": "OopyDoopy (Jon)",
+      "links": [
+        "https://www.nexusmods.com/witcher3/mods/10900",
+        "https://oopydoopy.github.io/renodx/renodx-thewitcher3.addon64"
+      ],
+      "gameAliases": [
+        "The Witcher 3: Wild Hunt (Next Gen)"
+      ]
+    },
+    {
+      "id": "the-witcher-3-wild-hunt-remastered-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "巫师3：狂猎 — 重制版",
+      "title": "RenoDX - Tonemapping Overhaul - SDR and HDR support - Color Grading Suite - Post Processing Adjustments",
+      "author": "OopyDoopy (Jon)",
+      "links": [
+        "https://www.nexusmods.com/witcher3/mods/10900",
+        "https://oopydoopy.github.io/renodx/renodx-thewitcher3remastered.addon64"
+      ],
+      "gameAliases": [
+        "The Witcher 3: Wild Hunt — Remastered",
+        "The Witcher 3: Wild Hunt",
+        "猎魔人3",
+        "Witcher 3"
+      ]
+    },
+    {
+      "id": "the-first-berserker-khazan-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "第一狂战士：卡赞",
+      "title": "RenoDX HDR",
+      "author": "Marat",
+      "links": [
+        "https://marat569.github.io/renodx/renodx-bersekerKhazan.addon64"
+      ],
+      "gameAliases": [
+        "The First Berserker: Khazan"
+      ]
+    },
+    {
+      "id": "titan-quest-anniversary-edition-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "泰坦之旅周年纪念版",
+      "title": "RenoDX HDR",
+      "author": "OopyDoopy (Jon)",
+      "links": [
+        "https://oopydoopy.github.io/renodx/renodx-grimdawn.addon32"
+      ],
+      "gameAliases": [
+        "Titan Quest Anniversary Edition"
+      ]
+    },
+    {
+      "id": "tom-clancy-s-splinter-cell-blacklist-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "细胞分裂：黑名单",
+      "title": "RenoDX - HDR - Color Grade for Splinter Cell Blacklist",
+      "author": "Musa",
+      "links": [
+        "https://www.nexusmods.com/splintercellblacklist/mods/46",
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-scblacklist.addon32"
+      ],
+      "gameAliases": [
+        "Tom Clancy's Splinter Cell Blacklist"
+      ]
+    },
+    {
+      "id": "tom-clancy-s-splinter-cell-chaos-theory-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "细胞分裂：混沌理论",
+      "title": "RenoDX HDR",
+      "author": "boostedwarr",
+      "links": [
+        "https://github.com/ldavid1994/renodx/releases/download/scct-snapshot/renodx-scct.addon32"
+      ],
+      "gameAliases": [
+        "Tom Clancy's Splinter Cell: Chaos Theory"
+      ]
+    },
+    {
+      "id": "tomb-raider-2013-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "古墓丽影",
+      "title": "RenoDX HDR",
+      "author": "ShortFuse",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-tombraider2013.addon32"
+      ],
+      "gameAliases": [
+        "Tomb Raider (2013)",
+        "古墓丽影9",
+        "TR2013",
+        "Tomb Raider"
+      ]
+    },
+    {
+      "id": "total-war-three-kingdoms-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "全面战争：三国",
+      "title": "RenoDX HDR",
+      "author": "Forge",
+      "links": [
+        "https://sgtforgery.github.io/renodx/renodx-tw-3kingdoms.addon64"
+      ],
+      "gameAliases": [
+        "Total War: THREE KINGDOMS"
+      ]
+    },
+    {
+      "id": "toy-story-3-complete-edition-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "玩具总动员3：完整版",
+      "title": "RenoDX HDR",
+      "author": "Steve161803",
+      "links": [
+        "https://github.com/steve161803/renodx/releases/download/snapshot/renodx-toystory3ce.addon64"
+      ],
+      "gameAliases": [
+        "Toy Story 3: Complete Edition"
+      ]
+    },
+    {
+      "id": "trine-2-complete-story-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "三位一体2：完整故事",
+      "title": "RenoDX HDR",
+      "author": "MorshuTheTrader (Chris)",
+      "links": [
+        "https://github.com/chrisboyer2/renodx/releases/download/v2.0/renodx-trine2.addon64"
+      ],
+      "gameAliases": [
+        "Trine 2: Complete Story"
+      ]
+    },
+    {
+      "id": "tunic-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "丘尼卡传说",
+      "title": "RenoDX - HDR Mod",
+      "author": "ShortFuse",
+      "links": [
+        "https://www.nexusmods.com/tunic/mods/8",
+        "https://clshortfuse.github.io/renodx/renodx-tunic.addon64"
+      ],
+      "gameAliases": [
+        "TUNIC"
+      ]
+    },
+    {
+      "id": "uncharted-legacy-of-thieves-collection-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "神秘海域：盗贼遗产合集",
+      "title": "RenoDX - HDR Bug Fix",
+      "author": "Musa",
+      "links": [
+        "https://www.nexusmods.com/unchartedlegacyofthievescollection/mods/107",
+        "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-unchartedlotc.addon64"
+      ],
+      "gameAliases": [
+        "UNCHARTED™: Legacy of Thieves Collection",
+        "Uncharted: Legacy of Thieves Collection",
+        "UNCHARTED: Legacy of Thieves Collection"
+      ]
+    },
+    {
+      "id": "valheim-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "英灵神殿",
+      "title": "RenoDX - Tonemapping Overhaul - Native HDR Added -- Color Grading Suite - Post Processing Adjustments",
+      "author": "OopyDoopy (Jon)",
+      "links": [
+        "https://www.nexusmods.com/valheim/mods/2958",
+        "https://oopydoopy.github.io/renodx/renodx-valheim.addon64"
+      ],
+      "gameAliases": [
+        "Valheim",
+        "Valheim: 英灵神殿",
+        "Valheim：英灵神殿"
+      ]
+    },
+    {
+      "id": "warhammer-40-000-darktide-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "战锤40K：暗潮",
+      "title": "RenoDX - HDR - Tonemap - Color Grade",
+      "author": "Ritsu",
+      "links": [
+        "https://www.nexusmods.com/warhammer40kdarktide/mods/498"
+      ],
+      "gameAliases": [
+        "Warhammer 40,000: Darktide"
+      ]
+    },
+    {
+      "id": "warhammer-40-000-space-marine-2-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "战锤40K：星际战士2",
+      "title": "RenoDX - HDR - Tonemap - Color Grade",
+      "author": "Ritsu",
+      "links": [
+        "https://www.nexusmods.com/warhammer40000spacemarine2/mods/207",
+        "https://clshortfuse.github.io/renodx/renodx-spacemarine2.addon64"
+      ],
+      "gameAliases": [
+        "Warhammer 40,000: Space Marine 2"
+      ]
+    },
+    {
+      "id": "watch-dogs-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "看门狗",
+      "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "author": "Voosh",
+      "links": [
+        "https://www.nexusmods.com/watchdogs/mods/331",
+        "https://clshortfuse.github.io/renodx/renodx-watchdogs.addon64"
+      ],
+      "gameAliases": [
+        "Watch_Dogs",
+        "Watch Dogs",
+        "Watch Dogs 1",
+        "看门狗1"
+      ]
+    },
+    {
+      "id": "wuthering-waves-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "鸣潮",
+      "title": "RenoDX HDR",
+      "author": "Wuwano",
+      "links": [
+        "https://clshortfuse.github.io/renodx/renodx-wutheringwaves.addon64"
+      ],
+      "gameAliases": [
+        "Wuthering Waves"
+      ]
+    },
+    {
+      "id": "xcom-2-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "幽浮2",
+      "title": "RenoDX HDR",
+      "author": "Forge",
+      "links": [
+        "https://sgtforgery.github.io/renodx/renodx-xcom2.addon64"
+      ],
+      "gameAliases": [
+        "XCOM 2"
+      ]
+    },
+    {
+      "id": "ys-ix-monstrum-nox-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "伊苏IX -怪人之夜-",
+      "title": "RenoDX HDR",
+      "author": "My Name",
+      "links": [
+        "https://danaforever.github.io/renodx/renodx-ys9.addon64"
+      ],
+      "gameAliases": [
+        "YS IX: Monstrum Nox"
+      ]
+    },
+    {
+      "id": "ys-x-nordics-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "伊苏X -北境历险-",
+      "title": "YS10 Fixed Native HDR - RenoDX",
+      "author": "Marat",
+      "links": [
+        "https://www.nexusmods.com/ysxnordics/mods/11",
+        "https://marat569.github.io/renodx/renodx-ys10.addon64"
+      ],
+      "gameAliases": [
+        "Ys X: Nordics"
+      ]
+    },
+    {
+      "id": "ys-x-proud-nordics-hdr",
+      "section": "hdr",
+      "kind": "hdr-mod",
+      "game": "伊苏X -诺曼荣光-",
+      "title": "RenoDX HDR",
+      "author": "Toru",
+      "links": [
+        "https://github.com/Toru77/renodx/releases/download/snapshot/renodx-ys10pn.addon64"
+      ],
+      "gameAliases": [
+        "Ys X: Proud Nordics"
       ]
     }
   ]
