@@ -55,7 +55,7 @@ body:
     id: entry-type
     attributes:
       label: 内部资料类型
-      description: 中文支持填 patch 或 translation-fix；DS5 原生支持填 native，其余 DS5 MOD 填 controller-mod 或 ui-mod；HDR 支持填 hdr-mod。页面会把 DS5 后两者合并显示为 MOD 支持。
+      description: 中文支持填 patch 或 translation-fix；DS5 原生支持填 native，其余 DS5 MOD 填 controller-mod 或 ui-mod；HDR 支持填 hdr-mod。页面会把 DS5 后两者显示为 DS5 MOD 支持。
     validations:
       required: true
   - type: input
