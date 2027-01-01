@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-31",
+  "lastUpdated": "2027-01-02",
   "contentLicense": "CC-BY-4.0; see LICENSE-DATA.md for scope and attribution",
   "contentAttribution": "游戏补完计划贡献者",
   "entries": [
@@ -10,6 +10,7 @@
       "kind": "patch",
       "game": "苍白彼岸",
       "title": "The Pale Beyond 简体中文汉化补丁",
+      "titleZh": "苍白彼岸 简体中文汉化补丁",
       "author": "RandolphVI",
       "links": [
         "https://github.com/RandolphVI/ThePaleBeyond_Chinese"
@@ -33,6 +34,7 @@
         "Athanasy"
       ],
       "title": "Athanasy 简体中文汉化补丁",
+      "titleZh": "阿萨纳西 简体中文汉化补丁",
       "author": "RandolphVI",
       "links": [
         "https://github.com/RandolphVI/Athanasy_Chinese"
@@ -54,6 +56,7 @@
         "Dawnwalker"
       ],
       "title": "Native DualSense Prompts",
+      "titleZh": "原生 DualSense 按键提示",
       "author": "LastGunslinger9",
       "links": [
         "https://github.com/LastGunslinger9/dawnwalker-ps-prompts"
@@ -73,6 +76,7 @@
         "量子裂痕"
       ],
       "title": "QuantumBreak Simplified Chinese",
+      "titleZh": "量子破碎 简体中文汉化",
       "author": "NoWindNoMoon",
       "links": [
         "https://www.nexusmods.com/quantumbreak/mods/12",
@@ -90,6 +94,7 @@
         "AW Remastered"
       ],
       "title": "AlanWake Remastered Simplified Chinese",
+      "titleZh": "心灵杀手：重制版 简体中文汉化",
       "author": "NoWindNoMoon",
       "links": [
         "https://www.nexusmods.com/alanwakeremastered/mods/31",
@@ -107,6 +112,7 @@
         "LIS"
       ],
       "title": "Life is Strange Simplified Chinese",
+      "titleZh": "奇异人生 简体中文汉化",
       "author": "NoWindNoMoon",
       "links": [
         "https://www.nexusmods.com/lifeistrange/mods/115",
@@ -125,6 +131,7 @@
         "羞辱二"
       ],
       "title": "Simplified Chinese Translation",
+      "titleZh": "简体中文翻译",
       "author": "NoWindNoMoon",
       "links": [
         "https://www.nexusmods.com/dishonored2/mods/188",
@@ -142,6 +149,7 @@
         "AW2"
       ],
       "title": "AW2 Simplified Chinese Localization Fix",
+      "titleZh": "心灵杀手2 简体中文本地化修复",
       "author": "lostink（创建者）；inkdesign（上传者）",
       "links": [
         "https://www.nexusmods.com/alanwake2/mods/11"
@@ -158,6 +166,7 @@
         "DOOM永恒"
       ],
       "title": "DOOM_Eternal_Chinese_Font",
+      "titleZh": "毁灭战士：永恒 中文字体",
       "author": "NoWindNoMoon",
       "links": [
         "https://www.nexusmods.com/doometernal/mods/1691",
@@ -176,6 +185,7 @@
         "DOOM2016"
       ],
       "title": "DOOM_2016_Simplified_Chinese",
+      "titleZh": "毁灭战士 2016 简体中文汉化",
       "author": "NoWindNoMoon",
       "links": [
         "https://www.nexusmods.com/doom/mods/121",
@@ -193,6 +203,7 @@
         "DMC5"
       ],
       "title": "Ultimate Chinese Translation of DMC5",
+      "titleZh": "鬼泣5 终极中文汉化",
       "author": "SillyDizzyLizzy、Teapplesauce",
       "links": [
         "https://www.nexusmods.com/devilmaycry5/mods/4594"
@@ -209,6 +220,7 @@
         "SOTTR"
       ],
       "title": "Shadow of the Tomb Raider DualSense Mod - Adaptive Triggers",
+      "titleZh": "古墓丽影：暗影 DualSense MOD - 自适应扳机",
       "author": "Jexar（创建者）；Jexar20（上传者）",
       "links": [
         "https://www.nexusmods.com/shadowofthetombraider/mods/491"
@@ -229,6 +241,7 @@
         "TR2013"
       ],
       "title": "Tomb Raider DualSense Mod - Adaptive Triggers and Dynamic LEDs",
+      "titleZh": "古墓丽影 DualSense MOD - 自适应扳机与动态 LED 灯效",
       "author": "Jexar（创建者）；Jexar20（上传者）",
       "links": [
         "https://www.nexusmods.com/tombraider2013/mods/125"
@@ -249,6 +262,7 @@
         "ROTTR"
       ],
       "title": "Rise of the Tomb Raider DualSense Mod - Adaptive Triggers",
+      "titleZh": "古墓丽影：崛起 DualSense MOD - 自适应扳机",
       "author": "Jexar（创建者）；Jexar20（上传者）",
       "links": [
         "https://www.nexusmods.com/riseofthetombraider/mods/240"
@@ -269,6 +283,7 @@
         "SEKIRO"
       ],
       "title": "Sekiro Refined Chinese Localization",
+      "titleZh": "只狼：影逝二度 精修中文本地化",
       "author": "Etsoncius",
       "links": [
         "https://www.nexusmods.com/sekiro/mods/2902"
@@ -285,6 +300,7 @@
         "大表哥2"
       ],
       "title": "DualSense for RDR2 - Reworked incl. DS4 experimental version",
+      "titleZh": "荒野大镖客：救赎2 DualSense - 重制版（含 DS4 实验版本）",
       "author": "TochaRude",
       "links": [
         "https://www.nexusmods.com/reddeadredemption2/mods/11933",
@@ -306,6 +322,7 @@
         "TR2013"
       ],
       "title": "TR2013 - Simplified Chinese Translation",
+      "titleZh": "古墓丽影（2013）简体中文汉化",
       "author": "NoWindNoMoon",
       "links": [
         "https://www.nexusmods.com/tombraider2013/mods/207",
@@ -323,6 +340,7 @@
         "ROTTR"
       ],
       "title": "PS5 Buttons RoTTR",
+      "titleZh": "古墓丽影：崛起 PS5 按键图标",
       "author": "evilserge",
       "links": [
         "https://www.nexusmods.com/riseofthetombraider/mods/330"
@@ -343,6 +361,7 @@
         "TR2013"
       ],
       "title": "PlayStation Buttons Tomb Raider (2013)",
+      "titleZh": "古墓丽影（2013）PlayStation 按键图标",
       "author": "XxMartinxXGame",
       "links": [
         "https://www.nexusmods.com/tombraider2013/mods/224"
@@ -363,6 +382,7 @@
         "看门狗1"
       ],
       "title": "Watch Dogs 1 × PlayStation 5 DualSense Suite",
+      "titleZh": "看门狗 × PlayStation 5 DualSense 套件",
       "author": "EzioZL",
       "links": [
         "https://github.com/EzioZL/watchdogs-dualsense"
@@ -404,6 +424,7 @@
         "控制：终极版"
       ],
       "title": "Control DualSense Mod",
+      "titleZh": "控制-终极合辑 DualSense MOD",
       "author": "tpetsas",
       "links": [
         "https://www.nexusmods.com/control/mods/108",
@@ -431,6 +452,7 @@
         "消逝的光芒1"
       ],
       "title": "Dying Light DualSense",
+      "titleZh": "消逝的光芒 DualSense",
       "author": "WujekFoliarz",
       "links": [
         "https://github.com/WujekFoliarz/Dying-Light-1-DUALSENSE-MOD"
@@ -452,6 +474,7 @@
         "毁灭战士（2016）"
       ],
       "title": "DOOM (2016) DualSense Mod",
+      "titleZh": "毁灭战士（2016）DualSense MOD",
       "author": "tpetsas",
       "links": [
         "https://www.nexusmods.com/doom/mods/105",
@@ -498,6 +521,7 @@
         "DMC5"
       ],
       "title": "DMC5 DualSense",
+      "titleZh": "鬼泣5 DualSense",
       "author": "niczapol",
       "links": [
         "https://github.com/niczapol/dmc5-dualsense-mod"
@@ -520,6 +544,7 @@
         "和光汉化"
       ],
       "title": "Unofficial Chinese Translation for Skyrim Special Edition By With Light",
+      "titleZh": "上古卷轴5：天际特别版 非官方中文汉化（By With Light）",
       "author": "Team Heguanghanhua（上传：uiopwuyi）",
       "links": [
         "https://www.nexusmods.com/skyrimspecialedition/mods/139134"
@@ -539,6 +564,7 @@
         "狮尾圆体"
       ],
       "title": "Swei Gothic Font For Chinese Translation By With Light",
+      "titleZh": "中文汉化用 Swei Gothic 字体（By With Light）",
       "author": "onnoozzo",
       "links": [
         "https://www.nexusmods.com/skyrimspecialedition/mods/175914"
@@ -557,6 +583,7 @@
         "MHWI"
       ],
       "title": "MHWI Chinese Translation Renew with JPN fonts",
+      "titleZh": "怪物猎人：世界 冰原中文汉化重制（含日文字体）",
       "author": "evalyy（上传：evalyyy）",
       "links": [
         "https://www.nexusmods.com/monsterhunterworld/mods/3294"
@@ -573,6 +600,7 @@
         "CET"
       ],
       "title": "Mod Menu Simplified Chinese Font Fix",
+      "titleZh": "赛博朋克 2077 MOD 菜单简体中文字体修复",
       "author": "ZHANG（上传：ZHANGpablo）",
       "links": [
         "https://www.nexusmods.com/cyberpunk2077/mods/24048"
@@ -595,6 +623,7 @@
         "KCD2"
       ],
       "title": "Better Chinese Font",
+      "titleZh": "天国：拯救2 更佳中文字体",
       "author": "FrankTYLiu",
       "links": [
         "https://www.nexusmods.com/kingdomcomedeliverance2/mods/53"
@@ -637,6 +666,7 @@
         "RE4"
       ],
       "title": "DualSense Enhanced Edition",
+      "titleZh": "DualSense 增强版",
       "author": "RomarioCyrus",
       "links": [
         "https://www.nexusmods.com/residentevil42023/mods/6666"
@@ -656,6 +686,7 @@
         "Onimusha Way of the Sword"
       ],
       "title": "Onimusha DualSense Haptics",
+      "titleZh": "鬼武者：剑之道 DualSense 触觉反馈",
       "author": "AInine",
       "links": [
         "https://www.nexusmods.com/onimushawayofthesword/mods/137",
@@ -675,6 +706,7 @@
         "Hogwarts Legacy"
       ],
       "title": "Hogwarts Legacy - DualSense 5 Adaptive Triggers",
+      "titleZh": "霍格沃茨之遗 - DualSense 5 自适应扳机",
       "author": "WA7",
       "links": [
         "https://www.nexusmods.com/hogwartslegacy/mods/2465"
@@ -696,6 +728,7 @@
         "老滚5"
       ],
       "title": "Skyrim Dual Sense Adaptive Trigger Mod AE and SSE",
+      "titleZh": "上古卷轴5：天际特别版 DualSense 自适应扳机 MOD（AE 与 SSE）",
       "author": "dvize404",
       "links": [
         "https://www.nexusmods.com/skyrimspecialedition/mods/66165"
@@ -715,6 +748,7 @@
         "FO4"
       ],
       "title": "Fallout 4 Dual Sense Adaptive Trigger Mod - F4SE",
+      "titleZh": "辐射4 DualSense 自适应扳机 MOD - F4SE",
       "author": "dvize404",
       "links": [
         "https://www.nexusmods.com/fallout4/mods/62113"
@@ -735,6 +769,7 @@
         "GOW"
       ],
       "title": "God Of War DualSense Adaptive Triggers Mod",
+      "titleZh": "战神（2018）DualSense 自适应扳机 MOD",
       "author": "Jose Alisson（上传：gameplayjk）",
       "links": [
         "https://www.nexusmods.com/godofwar/mods/145"
@@ -754,6 +789,7 @@
         "RON"
       ],
       "title": "PlayStation Dualsense and Steam Deck Button Prompt Overrides",
+      "titleZh": "PlayStation DualSense 与 Steam Deck 按键提示替换",
       "author": "Chubbles64",
       "links": [
         "https://www.nexusmods.com/readyornot/mods/5596"
@@ -775,6 +811,7 @@
         "黑魂3"
       ],
       "title": "Dualsense (PS5) Button Icons for Dark Souls III",
+      "titleZh": "黑暗之魂3 DualSense（PS5）按键图标",
       "author": "Ignire",
       "links": [
         "https://www.nexusmods.com/darksouls3/mods/870"
@@ -794,6 +831,7 @@
         "Control"
       ],
       "title": "Simplified Chinese Localization Fix",
+      "titleZh": "简体中文本地化修复",
       "author": "inkdesign",
       "links": [
         "https://www.nexusmods.com/control/mods/168"
@@ -814,6 +852,7 @@
         "Control Resonant"
       ],
       "title": "Simplified Chinese Localization Fix",
+      "titleZh": "简体中文本地化修复",
       "author": "inkdesign",
       "links": [
         "https://www.nexusmods.com/controlresonant/mods/16"
@@ -837,6 +876,7 @@
         "MELE"
       ],
       "title": "Simplified Chinese Localization",
+      "titleZh": "简体中文本地化",
       "author": "ccboxes（上传：inkdesign）",
       "links": [
         "https://www.nexusmods.com/masseffectlegendaryedition/mods/1370"
@@ -853,6 +893,7 @@
         "Skyrim"
       ],
       "title": "After the Civil War - Siege Damage Repairs - Simplified Chinese Translation",
+      "titleZh": "内战之后 - 攻城损伤修复 - 简体中文翻译",
       "author": "onnoozzo",
       "links": [
         "https://www.nexusmods.com/skyrimspecialedition/mods/149465"
@@ -869,6 +910,7 @@
         "SkyUI"
       ],
       "title": "Chinese Translation for SkyUI By With Light",
+      "titleZh": "SkyUI 中文汉化（By With Light）",
       "author": "Team Heguanghanhua（上传：uiopwuyi）",
       "links": [
         "https://www.nexusmods.com/skyrimspecialedition/mods/139844"
@@ -885,6 +927,7 @@
         "Skyrim Cut Content Restoration"
       ],
       "title": "Chinese Translation for Skyrim Cut Content Restoration By With Light",
+      "titleZh": "天际删减内容恢复 中文汉化（By With Light）",
       "author": "Team Heguanghanhua（上传：uiopwuyi）",
       "links": [
         "https://www.nexusmods.com/skyrimspecialedition/mods/157612"
@@ -902,6 +945,7 @@
         "DSD"
       ],
       "title": "Dynamic String Distributor (DSD) Chinese Translation for WL",
+      "titleZh": "Dynamic String Distributor (DSD) 中文汉化（WL 版）",
       "author": "Team Heguanghanhua（上传：uiopwuyi）",
       "links": [
         "https://www.nexusmods.com/skyrimspecialedition/mods/139300"
@@ -916,6 +960,7 @@
         "Dead in Antares"
       ],
       "title": "Dead in Antares 简体中文汉化补丁",
+      "titleZh": "死于安塔瑞斯主星 简体中文汉化补丁",
       "author": "RandolphVI",
       "links": [
         "https://github.com/RandolphVI/DeadInAntares_Chinese"
@@ -936,6 +981,7 @@
         "Esoteric Ebb"
       ],
       "title": "Esoteric Ebb 简体中文汉化补丁",
+      "titleZh": "奥秘消退 简体中文汉化补丁",
       "author": "RandolphVI",
       "links": [
         "https://github.com/RandolphVI/EsotericEbb_Chinese"
@@ -956,6 +1002,7 @@
         "of the Devil"
       ],
       "title": "of the Devil 简体中文汉化补丁",
+      "titleZh": "恶魔辩护 简体中文汉化补丁",
       "author": "RandolphVI",
       "links": [
         "https://github.com/RandolphVI/oftheDevil_Chinese"
@@ -977,6 +1024,7 @@
         "007: First Light"
       ],
       "title": "007 First Light Simplified Chinese",
+      "titleZh": "007 初露锋芒 简体中文汉化",
       "author": "intergra",
       "links": [
         "https://www.nexusmods.com/007firstlight/mods/262",
@@ -993,6 +1041,7 @@
         "Alan Wake American Nightmare"
       ],
       "title": "Alan Wake's American Nightmare Simplified Chinese",
+      "titleZh": "心灵杀手：美国噩梦 简体中文汉化",
       "author": "intergra",
       "links": [
         "https://www.nexusmods.com/alanwakesamericannightmare/mods/8",
@@ -1009,6 +1058,7 @@
         "Alan Wake (2012)"
       ],
       "title": "Alan Wake Simplified Chinese",
+      "titleZh": "心灵杀手 简体中文汉化",
       "author": "intergra",
       "links": [
         "https://www.nexusmods.com/alanwake/mods/21",
@@ -1025,6 +1075,7 @@
         "Dishonored DOTO"
       ],
       "title": "Simplified Chinese Translation for Dishonored: Death of the Outsider",
+      "titleZh": "耻辱：界外魔之死 简体中文翻译",
       "author": "intergra",
       "links": [
         "https://github.com/intergra/Dishonored_DOTO_Simplified_Chinese_Translation"
@@ -1040,6 +1091,7 @@
         "Watch Dogs 2 × DualSense"
       ],
       "title": "Watch Dogs 2 × DualSense",
+      "titleZh": "看门狗2 × DualSense",
       "author": "EzioZL",
       "links": [
         "https://github.com/EzioZL/watchdogs2-dualsense-releases"
@@ -1060,6 +1112,7 @@
         "Ground Zeroes"
       ],
       "title": "MGSV-Ground-Zeros-DualSenseMOD",
+      "titleZh": "合金装备5：原爆点 DualSense MOD",
       "author": "WujekFoliarz",
       "links": [
         "https://github.com/WujekFoliarz/MGSV-Ground-Zeros-DualSenseMOD"
@@ -1080,6 +1133,7 @@
         "Dead Space"
       ],
       "title": "Dead Space DualSense Mod",
+      "titleZh": "死亡空间：重制版 DualSense MOD",
       "author": "tpetsas",
       "links": [
         "https://github.com/tpetsas/dead-space-dualsense-mod"
@@ -1467,6 +1521,7 @@
         "Dead Cells"
       ],
       "title": "[DCCM] DeadCell Haptics",
+      "titleZh": "死亡细胞 [DCCM] 触觉反馈",
       "author": "絷槊（小黑盒文章）；羟基钠（创意工坊）",
       "links": [
         "https://steamcommunity.com/sharedfiles/filedetails/?id=3851695778",
@@ -1503,6 +1558,7 @@
         "Onimusha Way of the Sword"
       ],
       "title": "Onimusha DualSense Controller Tool",
+      "titleZh": "鬼武者：剑之道 DualSense 手柄工具",
       "author": "zyjmc222",
       "links": [
         "https://www.nexusmods.com/onimushawayofthesword/mods/350",
@@ -7767,6 +7823,7 @@
         "尼尔：自动人形"
       ],
       "title": "NieR_Chinese",
+      "titleZh": "尼尔：机械纪元 中文汉化",
       "author": "WLong（Gitee账号：WLongWLong）",
       "links": [
         "https://gitee.com/WLongWLong/nier_chinese"
@@ -7810,6 +7867,7 @@
       "kind": "hdr-mod",
       "game": "007：初露锋芒",
       "title": "RenoDX - HDR - Rendering Enhancements - Color Grade for 007 First Light",
+      "titleZh": "RenoDX - 007：初露锋芒 HDR - 渲染增强 - 色彩分级",
       "author": "Musa",
       "links": [
         "https://www.nexusmods.com/007firstlight/mods/37",
@@ -7885,6 +7943,7 @@
       "kind": "hdr-mod",
       "game": "瘟疫传说：无罪",
       "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 模组 - 色彩分级 - 效果",
       "author": "Voosh",
       "links": [
         "https://www.nexusmods.com/aplaguetaleinnocence/mods/29/",
@@ -7900,6 +7959,7 @@
       "kind": "hdr-mod",
       "game": "瘟疫传说：安魂曲",
       "title": "RenoDX - HDR Fix - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 修复 - 色彩分级 - 效果",
       "author": "Hartapfel",
       "links": [
         "https://www.nexusmods.com/aplaguetalerequiem/mods/50"
@@ -7961,6 +8021,7 @@
       "kind": "hdr-mod",
       "game": "刺客信条2",
       "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 模组 - 色彩分级 - 效果",
       "author": "Hartapfel",
       "links": [
         "https://www.nexusmods.com/assassinscreedii/mods/250",
@@ -7979,6 +8040,7 @@
       "kind": "hdr-mod",
       "game": "刺客信条：兄弟会",
       "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 模组 - 色彩分级 - 效果",
       "author": "Hartapfel",
       "links": [
         "https://www.nexusmods.com/assassinscreedbrotherhood/mods/265",
@@ -7996,6 +8058,7 @@
       "kind": "hdr-mod",
       "game": "刺客信条：启示录",
       "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 模组 - 色彩分级 - 效果",
       "author": "Hartapfel",
       "links": [
         "https://www.nexusmods.com/assassinscreedrevelations/mods/190",
@@ -8013,6 +8076,7 @@
       "kind": "hdr-mod",
       "game": "刺客信条3",
       "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 模组 - 色彩分级 - 效果",
       "author": "Hartapfel",
       "links": [
         "https://www.nexusmods.com/assassinscreediii/mods/161"
@@ -8030,6 +8094,7 @@
       "kind": "hdr-mod",
       "game": "刺客信条3：重制版",
       "title": "RenoDX - HDR Fix - Nvidia DLAA Support  - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 修复 - 支持 NVIDIA DLAA - 色彩分级 - 效果",
       "author": "Hartapfel",
       "links": [
         "https://www.nexusmods.com/assassinscreediiiremastered/mods/169"
@@ -8062,6 +8127,7 @@
       "kind": "hdr-mod",
       "game": "刺客信条：黑旗 记忆重置",
       "title": "RenoDX - HDR - Color Grade",
+      "titleZh": "RenoDX - HDR - 色彩分级",
       "author": "Musa",
       "links": [
         "https://www.nexusmods.com/assassinscreedblackflagresynced/mods/42"
@@ -8094,6 +8160,7 @@
       "kind": "hdr-mod",
       "game": "刺客信条：大革命",
       "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 模组 - 色彩分级 - 效果",
       "author": "Voosh",
       "links": [
         "https://www.nexusmods.com/assassinscreedunity/mods/321"
@@ -8110,6 +8177,7 @@
       "kind": "hdr-mod",
       "game": "刺客信条：枭雄",
       "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 模组 - 色彩分级 - 效果",
       "author": "Voosh",
       "links": [
         "https://www.nexusmods.com/assassinscreedsyndicate/mods/157"
@@ -8126,6 +8194,7 @@
       "kind": "hdr-mod",
       "game": "刺客信条：起源",
       "title": "RenoDX - HDR Fix for Assassin's Creed Origins",
+      "titleZh": "RenoDX - 刺客信条：起源 HDR 修复",
       "author": "Musa",
       "links": [
         "https://www.nexusmods.com/assassinscreedorigins/mods/266",
@@ -8143,6 +8212,7 @@
       "kind": "hdr-mod",
       "game": "刺客信条：奥德赛",
       "title": "RenoDX - HDR Fix for Assassin's Creed Odyssey",
+      "titleZh": "RenoDX - 刺客信条：奥德赛 HDR 修复",
       "author": "Musa",
       "links": [
         "https://www.nexusmods.com/assassinscreedodyssey/mods/368",
@@ -8160,6 +8230,7 @@
       "kind": "hdr-mod",
       "game": "刺客信条：英灵殿",
       "title": "RenoDX - HDR Fix for Assassin's Creed Valhalla",
+      "titleZh": "RenoDX - 刺客信条：英灵殿 HDR 修复",
       "author": "Musa",
       "links": [
         "https://www.nexusmods.com/assassinscreedvalhalla/mods/347",
@@ -8177,6 +8248,7 @@
       "kind": "hdr-mod",
       "game": "刺客信条：幻景",
       "title": "RenoDX - HDR Fix for Assassin's Creed Mirage",
+      "titleZh": "RenoDX - 刺客信条：幻景 HDR 修复",
       "author": "Musa",
       "links": [
         "https://www.nexusmods.com/assassinscreedmirage/mods/160",
@@ -8194,6 +8266,7 @@
       "kind": "hdr-mod",
       "game": "刺客信条：影",
       "title": "RenoDX - HDR Fix for Assassin's Creed Shadows",
+      "titleZh": "RenoDX - 刺客信条：影 HDR 修复",
       "author": "Musa",
       "links": [
         "https://www.nexusmods.com/assassinscreedshadows/mods/18",
@@ -8211,6 +8284,7 @@
       "kind": "hdr-mod",
       "game": "神力科莎EVO",
       "title": "RenoDX - HDR - Bloom - Color Grade for Assetto Corsa EVO",
+      "titleZh": "RenoDX - 神力科莎EVO HDR - 泛光 - 色彩分级",
       "author": "Bit Viper",
       "links": [
         "https://www.nexusmods.com/assettocorsaevo/mods/8"
@@ -8327,6 +8401,7 @@
       "kind": "hdr-mod",
       "game": "宣誓",
       "title": "RenoDX - HDR - Tonemap - Bloom - Color Grade",
+      "titleZh": "RenoDX - HDR - 色调映射 - 泛光 - 色彩分级",
       "author": "Ritsu",
       "links": [
         "https://www.nexusmods.com/avowed/mods/101?tab=description"
@@ -8341,6 +8416,7 @@
       "kind": "hdr-mod",
       "game": "博德之门3",
       "title": "RenoDX - HDR - Tonemap - for Baldur's Gate 3",
+      "titleZh": "RenoDX - 博德之门3 HDR - 色调映射",
       "author": "Musa & Forge",
       "links": [
         "https://www.nexusmods.com/baldursgate3/mods/15892"
@@ -8370,6 +8446,7 @@
       "kind": "hdr-mod",
       "game": "蝙蝠侠：阿卡姆疯人院 年度版",
       "title": "RenoDX - HDR for Batman Arkham Asylum",
+      "titleZh": "RenoDX - 蝙蝠侠：阿卡姆疯人院 年度版 HDR",
       "author": "Musa",
       "links": [
         "https://www.nexusmods.com/batmanarkhamasylum/mods/283",
@@ -8418,6 +8495,7 @@
       "kind": "hdr-mod",
       "game": "超越善恶：20周年纪念版",
       "title": "RenoDX - Native HDR - SSGI - GTVBAO - Better Graphics",
+      "titleZh": "RenoDX - 原生 HDR - SSGI - GTVBAO - 更佳画面",
       "author": "Ostad",
       "links": [
         "https://www.nexusmods.com/beyondgoodandevil20thanniversaryedition/mods/1"
@@ -8520,6 +8598,7 @@
       "kind": "hdr-mod",
       "game": "使命召唤：黑色行动",
       "title": "RenoDX Call of Duty black ops 1",
+      "titleZh": "RenoDX - 使命召唤：黑色行动",
       "author": "Lego Liam Neeson",
       "links": [
         "https://www.nexusmods.com/callofdutyblackops/mods/23",
@@ -8536,6 +8615,7 @@
       "kind": "hdr-mod",
       "game": "使命召唤：现代战争3",
       "title": "RenoDX Call of Duty Modern Warfare 3 64 bit.",
+      "titleZh": "RenoDX - 使命召唤：现代战争3 64 位",
       "author": "Lego Liam Neeson",
       "links": [
         "https://www.nexusmods.com/callofdutymodernwarfare3/mods/38",
@@ -8598,6 +8678,7 @@
       "kind": "hdr-mod",
       "game": "使命召唤：黑色行动4",
       "title": "RenoDX - HDR Fixes for Call of Duty Black Ops 4",
+      "titleZh": "RenoDX - 使命召唤：黑色行动4 HDR 修复",
       "author": "XgarhontX",
       "links": [
         "https://www.nexusmods.com/callofdutyblackops4/mods/1"
@@ -8685,6 +8766,7 @@
       "kind": "hdr-mod",
       "game": "光与影：33号远征队",
       "title": "RenoDX - HDR - Tonemap - Color Grade",
+      "titleZh": "RenoDX - HDR - 色调映射 - 色彩分级",
       "author": "Ritsu & Musa",
       "links": [
         "https://www.nexusmods.com/clairobscurexpedition33/mods/6",
@@ -8715,6 +8797,7 @@
       "kind": "hdr-mod",
       "game": "控制: 共振",
       "title": "RenoDX - Improved HDR Tone Mapping and Color Grading",
+      "titleZh": "RenoDX - 改进 HDR 色调映射与色彩分级",
       "author": "Musa",
       "links": [
         "https://www.nexusmods.com/controlresonant/mods/92",
@@ -8731,6 +8814,7 @@
       "kind": "hdr-mod",
       "game": "时间旅者：重生曙光",
       "title": "Black Floor Fix - RenoDX",
+      "titleZh": "黑位修复 - RenoDX",
       "author": "Ersh",
       "links": [
         "https://www.nexusmods.com/cronosthenewdawn/mods/13"
@@ -8745,6 +8829,7 @@
       "kind": "hdr-mod",
       "game": "赛博朋克 2077",
       "title": "RenoDX - HDR Fix - Bloom - Vignette - Color Grade - Film Grain",
+      "titleZh": "RenoDX - HDR 修复 - 泛光 - 暗角 - 色彩分级 - 胶片颗粒",
       "author": "ShortFuse",
       "links": [
         "https://www.nexusmods.com/cyberpunk2077/mods/13912",
@@ -8762,6 +8847,7 @@
       "kind": "hdr-mod",
       "game": "黑暗之魂：重制版",
       "title": "RenoDX - HDR - Color Grade",
+      "titleZh": "RenoDX - HDR - 色彩分级",
       "author": "Musa",
       "links": [
         "https://www.nexusmods.com/darksoulsremastered/mods/822",
@@ -8778,6 +8864,7 @@
       "kind": "hdr-mod",
       "game": "暗黑血统：战神版",
       "title": "RenoDX - Post Processing Overhaul - Native HDR - Improved SDR",
+      "titleZh": "RenoDX - 后期处理大修 - 原生 HDR - 改进 SDR",
       "author": "OopyDoopy (Jon)",
       "links": [
         "https://www.nexusmods.com/darksiderswarmasterededition/mods/22",
@@ -8807,6 +8894,7 @@
       "kind": "hdr-mod",
       "game": "丧尸围城",
       "title": "RenoDX - HDR - DLSS FSR - Xbox360 Gamma - Better Graphics",
+      "titleZh": "RenoDX - HDR - DLSS FSR - Xbox360 伽马 - 更佳画面",
       "author": "Ostad",
       "links": [
         "https://www.nexusmods.com/deadrising/mods/37"
@@ -8837,6 +8925,7 @@
       "kind": "hdr-mod",
       "game": "死亡搁浅2：冥滩之上",
       "title": "RenoDX - HDR Fix for Death Stranding 2",
+      "titleZh": "RenoDX - 死亡搁浅2：冥滩之上 HDR 修复",
       "author": "Musa",
       "links": [
         "https://www.nexusmods.com/deathstranding2onthebeach/mods/8",
@@ -8857,6 +8946,7 @@
       "kind": "hdr-mod",
       "game": "杀出重围：人类分裂",
       "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 模组 - 色彩分级 - 效果",
       "author": "ShortFuse",
       "links": [
         "https://www.nexusmods.com/deusexmankinddivided/mods/28",
@@ -8873,6 +8963,7 @@
       "kind": "hdr-mod",
       "game": "鬼泣5",
       "title": "RenoDX - HDR Black Floor - Tonemap - PQ - LUT fix for Devil May Cry 5",
+      "titleZh": "RenoDX - 鬼泣5 HDR 黑位 - 色调映射 - PQ - LUT 修复",
       "author": "Musa",
       "links": [
         "https://www.nexusmods.com/devilmaycry5/mods/4044",
@@ -8890,6 +8981,7 @@
       "kind": "hdr-mod",
       "game": "尘埃4",
       "title": "RenoDX - HDR - Color Grade for DiRT 4",
+      "titleZh": "RenoDX - 尘埃4 HDR - 色彩分级",
       "author": "Bit Viper",
       "links": [
         "https://www.nexusmods.com/dirt4/mods/3"
@@ -8904,6 +8996,7 @@
       "kind": "hdr-mod",
       "game": "尘埃拉力赛2.0",
       "title": "RenoDX - HDR - PostFX - Color Grade for DiRT Rally 2.0",
+      "titleZh": "RenoDX - 尘埃拉力赛2.0 HDR - 后期特效 - 色彩分级",
       "author": "Bit Viper",
       "links": [
         "https://www.nexusmods.com/dirtrally2/mods/8"
@@ -8963,6 +9056,7 @@
       "kind": "hdr-mod",
       "game": "龙腾世纪：审判",
       "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 模组 - 色彩分级 - 效果",
       "author": "Voosh",
       "links": [
         "https://www.nexusmods.com/dragonageinquisition/mods/4286",
@@ -9010,6 +9104,7 @@
       "kind": "hdr-mod",
       "game": "七龙珠 电光炸裂！ZERO",
       "title": "RenoDX - HDR Fix - Tonemap - Color Grade",
+      "titleZh": "RenoDX - HDR 修复 - 色调映射 - 色彩分级",
       "author": "Ritsu",
       "links": [
         "https://www.nexusmods.com/dragonballsparkingzero/mods/512",
@@ -9025,6 +9120,7 @@
       "kind": "hdr-mod",
       "game": "消逝的光芒",
       "title": "RenoDX - HDR - Color Grade",
+      "titleZh": "RenoDX - HDR - 色彩分级",
       "author": "Musa",
       "links": [
         "https://www.nexusmods.com/dyinglight/mods/1195",
@@ -9042,6 +9138,7 @@
       "kind": "hdr-mod",
       "game": "消逝的光芒：困兽",
       "title": "RenoDX - HDR Fixes and Enhancements - Color Grade - Effects for Dying Light The Beast",
+      "titleZh": "RenoDX - 消逝的光芒：困兽 HDR 修复与增强 - 色彩分级 - 效果",
       "author": "Musa & Pumbo & Miru97",
       "links": [
         "https://www.nexusmods.com/dyinglightthebeast/mods/395",
@@ -9085,6 +9182,7 @@
       "kind": "hdr-mod",
       "game": "辐射4",
       "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 模组 - 色彩分级 - 效果",
       "author": "ShortFuse",
       "links": [
         "https://www.nexusmods.com/fallout4/mods/81123",
@@ -9101,6 +9199,7 @@
       "kind": "hdr-mod",
       "game": "辐射76",
       "title": "RenoDX - HDR Mod",
+      "titleZh": "RenoDX - HDR 模组",
       "author": "Musa & ShortFuse",
       "links": [
         "https://www.nexusmods.com/fallout76/mods/2559/",
@@ -9116,6 +9215,7 @@
       "kind": "hdr-mod",
       "game": "孤岛惊魂2",
       "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 模组 - 色彩分级 - 效果",
       "author": "Voosh",
       "links": [
         "https://www.nexusmods.com/farcry2/mods/350",
@@ -9133,6 +9233,7 @@
       "kind": "hdr-mod",
       "game": "孤岛惊魂3",
       "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 模组 - 色彩分级 - 效果",
       "author": "Voosh",
       "links": [
         "https://www.nexusmods.com/farcry3/mods/354",
@@ -9165,6 +9266,7 @@
       "kind": "hdr-mod",
       "game": "孤岛惊魂6",
       "title": "RenoDX - HDR Fix - Tonemap - for Far Cry 6",
+      "titleZh": "RenoDX - 孤岛惊魂6 HDR 修复 - 色调映射",
       "author": "Musa",
       "links": [
         "https://www.nexusmods.com/farcry6/mods/103",
@@ -9181,6 +9283,7 @@
       "kind": "hdr-mod",
       "game": "孤岛惊魂：原始杀戮",
       "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 模组 - 色彩分级 - 效果",
       "author": "Voosh",
       "links": [
         "https://www.nexusmods.com/farcryprimal/mods/28"
@@ -9196,6 +9299,7 @@
       "kind": "hdr-mod",
       "game": "模拟农场25",
       "title": "RenoDX - Graphics Overhaul - Tone Mapping Lighting Overhaul Plus",
+      "titleZh": "RenoDX - 画面大修 - 色调映射与光照大修 Plus",
       "author": "ToadintheHole",
       "links": [
         "https://www.nexusmods.com/farmingsimulator25/mods/230"
@@ -9254,6 +9358,7 @@
       "kind": "hdr-mod",
       "game": "最终幻想XIV：新生之境",
       "title": "RenoDX - Native HDR for FFXIV",
+      "titleZh": "RenoDX - 最终幻想XIV：新生之境 原生 HDR",
       "author": "Ersh & Pumbo & Maple",
       "links": [
         "https://www.nexusmods.com/finalfantasy14/mods/2326",
@@ -9313,6 +9418,7 @@
       "kind": "hdr-mod",
       "game": "战争机器4",
       "title": "RenoDX GearsofWar4",
+      "titleZh": "RenoDX - 战争机器4",
       "author": "Lego Liam Neeson",
       "links": [
         "https://www.nexusmods.com/gearsofwar4/mods/1"
@@ -9373,6 +9479,7 @@
       "kind": "hdr-mod",
       "game": "少女前线2：追放",
       "title": "RenoDX - HDR - Bloom - PostFX - Color Grade for GIRLS' FRONTLINE 2",
+      "titleZh": "RenoDX - 少女前线2：追放 HDR - 泛光 - 后期特效 - 色彩分级",
       "author": "Bit Viper",
       "links": [
         "https://www.nexusmods.com/girlsfrontline2exilium/mods/7"
@@ -9387,6 +9494,7 @@
       "kind": "hdr-mod",
       "game": "对马岛之魂 导演剪辑版",
       "title": "RenoDX - HDR fixes and enhancements - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 修复与增强 - 色彩分级 - 效果",
       "author": "Hartapfel",
       "links": [
         "https://www.nexusmods.com/ghostoftsushima/mods/886",
@@ -9403,6 +9511,7 @@
       "kind": "hdr-mod",
       "game": "幽灵线：东京",
       "title": "RenoDX - HDR Fix for Ghostwire Tokyo",
+      "titleZh": "RenoDX - 幽灵线：东京 HDR 修复",
       "author": "Musa",
       "links": [
         "https://www.nexusmods.com/ghostwiretokyo/mods/44",
@@ -9448,6 +9557,7 @@
       "kind": "hdr-mod",
       "game": "战神：诸神黄昏",
       "title": "RenoDX - HDR Fix - Tonemap - for God of War Ragnarok",
+      "titleZh": "RenoDX - 战神：诸神黄昏 HDR 修复 - 色调映射",
       "author": "Musa",
       "links": [
         "https://www.nexusmods.com/godofwarragnarok/mods/144",
@@ -9491,6 +9601,7 @@
       "kind": "hdr-mod",
       "game": "贪婪之秋",
       "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 模组 - 色彩分级 - 效果",
       "author": "Voosh",
       "links": [
         "https://www.nexusmods.com/greedfall/mods/195",
@@ -9534,6 +9645,7 @@
       "kind": "hdr-mod",
       "game": "绝境重启：归来",
       "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 模组 - 色彩分级 - 效果",
       "author": "Voosh",
       "links": [
         "https://www.nexusmods.com/shadowwarrior2/mods/7",
@@ -9565,6 +9677,7 @@
       "kind": "hdr-mod",
       "game": "杀手暗杀世界",
       "title": "RenoDX - HDR Fixes and Enhancements for HITMAN World of Assassination",
+      "titleZh": "RenoDX - 杀手暗杀世界 HDR 修复与增强",
       "author": "Musa",
       "links": [
         "https://www.nexusmods.com/hitman3/mods/1002",
@@ -9610,6 +9723,7 @@
       "kind": "hdr-mod",
       "game": "地平线：西之绝境",
       "title": "RenoDX - Native HDR Fix - Color Grade - Effects",
+      "titleZh": "RenoDX - 原生 HDR 修复 - 色彩分级 - 效果",
       "author": "DristoforColumb",
       "links": [
         "https://www.nexusmods.com/horizonforbiddenwest/mods/212",
@@ -9626,6 +9740,7 @@
       "kind": "hdr-mod",
       "game": "地平线：零之曙光 完整版",
       "title": "RenoDX - Native HDR Fix - Color Grade - Effects",
+      "titleZh": "RenoDX - 原生 HDR 修复 - 色彩分级 - 效果",
       "author": "DristoforColumb",
       "links": [
         "https://www.nexusmods.com/horizonzerodawn/mods/360",
@@ -9642,6 +9757,7 @@
       "kind": "hdr-mod",
       "game": "地平线：零之曙光 重制版",
       "title": "RenoDX - Native HDR Fix - Color Grade - Effects",
+      "titleZh": "RenoDX - 原生 HDR 修复 - 色彩分级 - 效果",
       "author": "DristoforColumb",
       "links": [
         "https://www.nexusmods.com/horizonzerodawnremastered/mods/48",
@@ -9658,6 +9774,7 @@
       "kind": "hdr-mod",
       "game": "阿凡达",
       "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 模组 - 色彩分级 - 效果",
       "author": "Voosh",
       "links": [
         "https://www.nexusmods.com/farcry2/mods/350",
@@ -9717,6 +9834,7 @@
       "kind": "hdr-mod",
       "game": "天国：拯救2",
       "title": "RenoDX - HDR - Tonemap - Bloom - Color Grade",
+      "titleZh": "RenoDX - HDR - 色调映射 - 泛光 - 色彩分级",
       "author": "Ritsu",
       "links": [
         "https://www.nexusmods.com/kingdomcomedeliverance2/mods/354?",
@@ -9734,6 +9852,7 @@
       "kind": "hdr-mod",
       "game": "阿玛拉王国：惩罚 重制版",
       "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 模组 - 色彩分级 - 效果",
       "author": "Voosh",
       "links": [
         "https://www.nexusmods.com/kingdomsofamalurrereckoning/mods/54/",
@@ -9763,6 +9882,7 @@
       "kind": "hdr-mod",
       "game": "乐高哈利·波特合集",
       "title": "RenoDX - True HDR Mod",
+      "titleZh": "RenoDX - 真 HDR 模组",
       "author": "Souperman9",
       "links": [
         "https://www.nexusmods.com/legoharrypottercollection/mods/4",
@@ -9779,6 +9899,7 @@
       "kind": "hdr-mod",
       "game": "人中之龙８外传：夏威夷海盗",
       "title": "Native HDR Fix -- RenoDX HDR",
+      "titleZh": "原生 HDR 修复 -- RenoDX HDR",
       "author": "Marat",
       "links": [
         "https://www.nexusmods.com/likeadragonpirateyakuzainhawaii/mods/31",
@@ -9796,6 +9917,7 @@
       "kind": "hdr-mod",
       "game": "人中之龙７外传 无名之龙",
       "title": "Native HDR Fix -- RenoDX HDR",
+      "titleZh": "原生 HDR 修复 -- RenoDX HDR",
       "author": "Marat",
       "links": [
         "https://www.nexusmods.com/likeadragonpirateyakuzainhawaii/mods/31",
@@ -9813,6 +9935,7 @@
       "kind": "hdr-mod",
       "game": "人中之龙８",
       "title": "Native HDR Fix -- RenoDX HDR",
+      "titleZh": "原生 HDR 修复 -- RenoDX HDR",
       "author": "Marat",
       "links": [
         "https://www.nexusmods.com/likeadragonpirateyakuzainhawaii/mods/31",
@@ -9830,6 +9953,7 @@
       "kind": "hdr-mod",
       "game": "失落的星球：极限状态 - 殖民地版",
       "title": "RenoDX - HDR Mod",
+      "titleZh": "RenoDX - HDR 模组",
       "author": "ShortFuse",
       "links": [
         "https://www.nexusmods.com/lostplanetextremeconditioncoloniesedition/mods/2",
@@ -9860,6 +9984,7 @@
       "kind": "hdr-mod",
       "game": "四海兄弟：最终版",
       "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 模组 - 色彩分级 - 效果",
       "author": "Voosh",
       "links": [
         "https://www.nexusmods.com/mafiadefinitiveedition/mods/235/",
@@ -9875,6 +10000,7 @@
       "kind": "hdr-mod",
       "game": "漫威银河护卫队",
       "title": "RenoDX - Better HDR - DLSS Ray Reconstruction - Better Ray Tracing - and more",
+      "titleZh": "RenoDX - 更佳 HDR - DLSS 光线重建 - 更佳光线追踪 - 等",
       "author": "Ostad",
       "links": [
         "https://www.nexusmods.com/marvelsguardiansofthegalaxy/mods/15"
@@ -9889,6 +10015,7 @@
       "kind": "hdr-mod",
       "game": "漫威蜘蛛侠2",
       "title": "RenoDX - HDR Fix - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 修复 - 色彩分级 - 效果",
       "author": "Hartapfel",
       "links": [
         "https://www.nexusmods.com/marvelsspiderman2/mods/3256",
@@ -9904,6 +10031,7 @@
       "kind": "hdr-mod",
       "game": "漫威蜘蛛侠：迈尔斯·莫拉莱斯",
       "title": "RenoDX - HDR Fix - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 修复 - 色彩分级 - 效果",
       "author": "Hartapfel",
       "links": [
         "https://www.nexusmods.com/spidermanmilesmorales/mods/891",
@@ -9919,6 +10047,7 @@
       "kind": "hdr-mod",
       "game": "漫威蜘蛛侠 重制版",
       "title": "RenoDX - HDR Fix - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 修复 - 色彩分级 - 效果",
       "author": "Hartapfel",
       "links": [
         "https://www.nexusmods.com/marvelsspidermanremastered/mods/6501",
@@ -9934,6 +10063,7 @@
       "kind": "hdr-mod",
       "game": "质量效应：仙女座",
       "title": "RenoDX - Native HDR Fix - Color Grade - Effects",
+      "titleZh": "RenoDX - 原生 HDR 修复 - 色彩分级 - 效果",
       "author": "DristoforColumb",
       "links": [
         "https://www.nexusmods.com/masseffectandromeda/mods/1348",
@@ -9967,6 +10097,7 @@
       "kind": "hdr-mod",
       "game": "暗喻幻想：ReFantazio",
       "title": "RenoDX - HDR Mod - Color Grade",
+      "titleZh": "RenoDX - HDR 模组 - 色彩分级",
       "author": "Ritsu",
       "links": [
         "https://www.nexusmods.com/metaphorrefantazio/mods/50",
@@ -10030,6 +10161,7 @@
       "kind": "hdr-mod",
       "game": "中土世界：战争之影",
       "title": "RenoDX - HDR Fix - Tonemap - Color Grade",
+      "titleZh": "RenoDX - HDR 修复 - 色调映射 - 色彩分级",
       "author": "Musa",
       "links": [
         "https://www.nexusmods.com/middleearthshadowofwar/mods/130?tab=description",
@@ -10046,6 +10178,7 @@
       "kind": "hdr-mod",
       "game": "镜之边缘",
       "title": "RenoDX - Native HDR for Mirror's Edge",
+      "titleZh": "RenoDX - 镜之边缘 原生 HDR",
       "author": "XgarhontX",
       "links": [
         "https://www.nexusmods.com/mirrorsedge/mods/24"
@@ -10090,6 +10223,7 @@
       "kind": "hdr-mod",
       "game": "怪物猎人：荒野",
       "title": "RenoDX - Tonemapping Overhaul - Color Grading Suite - SDR and HDR Support",
+      "titleZh": "RenoDX - 色调映射大修 - 色彩分级套件 - 支持 SDR 与 HDR",
       "author": "Ritsu & OopyDoopy (Jon)",
       "links": [
         "https://www.nexusmods.com/monsterhunterwilds/mods/202?tab=description",
@@ -10107,6 +10241,7 @@
       "kind": "hdr-mod",
       "game": "怪物猎人：世界",
       "title": "RenoDX - Native HDR Fix -- Color Grading Suite",
+      "titleZh": "RenoDX - 原生 HDR 修复 -- 色彩分级套件",
       "author": "OopyDoopy (Jon)",
       "links": [
         "https://www.nexusmods.com/monsterhunterworld/mods/8395",
@@ -10142,6 +10277,7 @@
       "kind": "hdr-mod",
       "game": "极品飞车：亡命狂飙",
       "title": "RenoDX - Native HDR for Need for Speed The Run",
+      "titleZh": "RenoDX - 极品飞车：亡命狂飙 原生 HDR",
       "author": "XgarhontX",
       "links": [
         "https://www.nexusmods.com/needforspeedtherun/mods/2"
@@ -10157,6 +10293,7 @@
       "kind": "hdr-mod",
       "game": "极品飞车17：最高通缉",
       "title": "RenoDX - Native HDR for Need For Speed Most Wanted 2012",
+      "titleZh": "RenoDX - 极品飞车17：最高通缉 原生 HDR",
       "author": "XgarhontX",
       "links": [
         "https://www.nexusmods.com/needforspeedmostwanted2012/mods/90"
@@ -10173,6 +10310,7 @@
       "kind": "hdr-mod",
       "game": "极品飞车19",
       "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 模组 - 色彩分级 - 效果",
       "author": "Voosh",
       "links": [
         "https://www.nexusmods.com/needforspeed2016/mods/97",
@@ -10232,6 +10370,7 @@
       "kind": "hdr-mod",
       "game": "无人深空",
       "title": "RenoDX - Tonemapping Overhaul - SDR and HDR Support - Color Grading Suite",
+      "titleZh": "RenoDX - 色调映射大修 - 支持 SDR 与 HDR - 色彩分级套件",
       "author": "OopyDoopy (Jon)",
       "links": [
         "https://www.nexusmods.com/nomanssky/mods/4061"
@@ -10262,6 +10401,7 @@
       "kind": "hdr-mod",
       "game": "OPUS：龙脉常歌 - 最终版",
       "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 模组 - 色彩分级 - 效果",
       "author": "Talos",
       "links": [
         "https://www.nexusmods.com/opusechoofstarsongfullbloomedition/mods/1",
@@ -10277,6 +10417,7 @@
       "kind": "hdr-mod",
       "game": "精灵与萤火意志",
       "title": "RenoDX - HDR Fix - Tonemap - Color Grade",
+      "titleZh": "RenoDX - HDR 修复 - 色调映射 - 色彩分级",
       "author": "Musa",
       "links": [
         "https://www.nexusmods.com/oriandthewillofthewisps/mods/4",
@@ -10292,6 +10433,7 @@
       "kind": "hdr-mod",
       "game": "天外世界2",
       "title": "RenoDX - HDR Fix - Tonemap - Color Grade",
+      "titleZh": "RenoDX - HDR 修复 - 色调映射 - 色彩分级",
       "author": "Ritsu",
       "links": [
         "https://www.nexusmods.com/theouterworlds2/mods/77"
@@ -10363,6 +10505,7 @@
       "kind": "hdr-mod",
       "game": "波斯王子：时之砂",
       "title": "RenoDX - DLSS - Native HDR",
+      "titleZh": "RenoDX - DLSS - 原生 HDR",
       "author": "Ostad",
       "links": [
         "https://www.nexusmods.com/princeofpersiathesandsoftime/mods/33"
@@ -10377,6 +10520,7 @@
       "kind": "hdr-mod",
       "game": "波斯王子：武者之心",
       "title": "RenoDX - DLSS - Native HDR",
+      "titleZh": "RenoDX - DLSS - 原生 HDR",
       "author": "Ostad",
       "links": [
         "https://www.nexusmods.com/princeofpersiawarriorwithin/mods/66"
@@ -10392,6 +10536,7 @@
       "kind": "hdr-mod",
       "game": "波斯王子3：王者无双",
       "title": "RenoDX - DLSS - Native HDR",
+      "titleZh": "RenoDX - DLSS - 原生 HDR",
       "author": "Ostad",
       "links": [
         "https://www.nexusmods.com/princeofpersiathetwothrones/mods/37"
@@ -10406,6 +10551,7 @@
       "kind": "hdr-mod",
       "game": "荒野大镖客：救赎",
       "title": "RenoDX - HDR Fix for Red Dead Redemption",
+      "titleZh": "RenoDX - 荒野大镖客：救赎 HDR 修复",
       "author": "Musa",
       "links": [
         "https://www.nexusmods.com/reddeadredemption/mods/434"
@@ -10448,6 +10594,7 @@
       "kind": "hdr-mod",
       "game": "生化危机2：重制版",
       "title": "RenoDX - HDR Black Floor and Tonemap fix for Resident Evil 2 (DX12 RT version only)",
+      "titleZh": "RenoDX - 生化危机2：重制版 HDR 黑位与色调映射修复（仅 DX12 光追版）",
       "author": "Musa",
       "links": [
         "https://www.nexusmods.com/residentevil22019/mods/1644",
@@ -10467,6 +10614,7 @@
       "kind": "hdr-mod",
       "game": "生化危机3：重制版",
       "title": "RenoDX - HDR Black Floor - Tonemap - PQ fix for Resident Evil 3 (DX12 RT version only)",
+      "titleZh": "RenoDX - 生化危机3：重制版 HDR 黑位 - 色调映射 - PQ 修复（仅 DX12 光追版）",
       "author": "Musa",
       "links": [
         "https://www.nexusmods.com/residentevil32020/mods/998",
@@ -10482,6 +10630,7 @@
       "kind": "hdr-mod",
       "game": "生化危机4：重制版",
       "title": "RenoDX - HDR Fix - Tonemap - Gamma for Resident Evil 4",
+      "titleZh": "RenoDX - 生化危机4：重制版 HDR 修复 - 色调映射 - 伽马",
       "author": "Musa",
       "links": [
         "https://www.nexusmods.com/residentevil42023/mods/3511",
@@ -10515,6 +10664,7 @@
       "kind": "hdr-mod",
       "game": "生化危机7",
       "title": "RenoDX - HDR Black Floor - Tonemap - PQ - LUT fix for Resident Evil 7 (DX12 RT only)",
+      "titleZh": "RenoDX - 生化危机7 HDR 黑位 - 色调映射 - PQ - LUT 修复（仅 DX12 光追）",
       "author": "Musa",
       "links": [
         "https://www.nexusmods.com/residentevil7/mods/152",
@@ -10530,6 +10680,7 @@
       "kind": "hdr-mod",
       "game": "生化危机：安魂曲",
       "title": "RenoDX for Resident Evil Requiem - HDR - Color Grade",
+      "titleZh": "RenoDX - 生化危机：安魂曲 HDR - 色彩分级",
       "author": "Musa",
       "links": [
         "https://www.nexusmods.com/residentevilrequiem/mods/20"
@@ -10546,6 +10697,7 @@
       "kind": "hdr-mod",
       "game": "生化危机 村庄",
       "title": "RenoDX - HDR Black Floor - Tonemap - PQ - LUT fix for Resident Evil Village (DX12 only)",
+      "titleZh": "RenoDX - 生化危机 村庄 HDR 黑位 - 色调映射 - PQ - LUT 修复（仅 DX12）",
       "author": "Musa",
       "links": [
         "https://www.nexusmods.com/residentevilvillage/mods/490",
@@ -10563,6 +10715,7 @@
       "kind": "hdr-mod",
       "game": "共鸣：瘟疫传说传承",
       "title": "RenoDX - HDR Fix - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 修复 - 色彩分级 - 效果",
       "author": "Hartapfel",
       "links": [
         "https://www.nexusmods.com/resonanceaplaguetalelegacy/mods/38"
@@ -10710,6 +10863,7 @@
       "kind": "hdr-mod",
       "game": "影子武士 & 影子武士2",
       "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 模组 - 色彩分级 - 效果",
       "author": "Voosh",
       "links": [
         "https://www.nexusmods.com/shadowwarrior2/mods/7",
@@ -10753,6 +10907,7 @@
       "kind": "hdr-mod",
       "game": "寂静岭2：重制版",
       "title": "RenoDX -  Black Floor Fix - HDR Tone Mapping Fix - HDR DLSS Frame Generation Fix",
+      "titleZh": "RenoDX - 黑位修复 - HDR 色调映射修复 - HDR DLSS 帧生成修复",
       "author": "Ersh",
       "links": [
         "https://www.nexusmods.com/silenthill2/mods/145",
@@ -10771,6 +10926,7 @@
       "kind": "hdr-mod",
       "game": "寂静岭f",
       "title": "RenoDX - HDR Fix for Silent Hill f",
+      "titleZh": "RenoDX - 寂静岭f HDR 修复",
       "author": "Musa",
       "links": [
         "https://www.nexusmods.com/silenthillf/mods/64",
@@ -10803,6 +10959,7 @@
       "kind": "hdr-mod",
       "game": "狙击精英5",
       "title": "RenoDX - Native HDR - Better AA - Better Post Processing",
+      "titleZh": "RenoDX - 原生 HDR - 更佳抗锯齿 - 更佳后期处理",
       "author": "Ostad",
       "links": [
         "https://www.nexusmods.com/sniperelite5/mods/22"
@@ -10817,6 +10974,7 @@
       "kind": "hdr-mod",
       "game": "索尼克×夏特 世代重启",
       "title": "RenoDX - Native HDR - Better Image quality - Better Post Processing",
+      "titleZh": "RenoDX - 原生 HDR - 更佳画质 - 更佳后期处理",
       "author": "Ostad",
       "links": [
         "https://www.nexusmods.com/sonicxshadowgenerations/mods/25"
@@ -10888,6 +11046,7 @@
       "kind": "hdr-mod",
       "game": "极限巅峰",
       "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 模组 - 色彩分级 - 效果",
       "author": "Voosh",
       "links": [
         "https://www.nexusmods.com/assassinscreedsyndicate/mods/157"
@@ -10946,6 +11105,7 @@
       "kind": "hdr-mod",
       "game": "街头霸王6",
       "title": "RenoDX - HDR - Tonemap - Color Grade",
+      "titleZh": "RenoDX - HDR - 色调映射 - 色彩分级",
       "author": "Ritsu & Bit Viper",
       "links": [
         "https://www.nexusmods.com/streetfighter6/mods/2624",
@@ -10963,6 +11123,7 @@
       "kind": "hdr-mod",
       "game": "日落过载",
       "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 模组 - 色彩分级 - 效果",
       "author": "Voosh",
       "links": [
         "https://www.nexusmods.com/sunsetoverdrive/mods/8/",
@@ -10978,6 +11139,7 @@
       "kind": "hdr-mod",
       "game": "刀剑神域：彼岸游境",
       "title": "RenoDX - Native HDR - ReShade Before UI - Exposure Adjustment",
+      "titleZh": "RenoDX - 原生 HDR - UI 前 ReShade - 曝光调整",
       "author": "Toru",
       "links": [
         "https://www.nexusmods.com/saoalicizationlycoris/mods/5/",
@@ -11007,6 +11169,7 @@
       "kind": "hdr-mod",
       "game": "美德传奇f：复刻版",
       "title": "RenoDX - HDR Fix - Tonemap - Color Grade",
+      "titleZh": "RenoDX - HDR 修复 - 色调映射 - 色彩分级",
       "author": "Ritsu",
       "links": [
         "https://www.nexusmods.com/talesofgracesfremastered/mods/6/",
@@ -11024,6 +11187,7 @@
       "kind": "hdr-mod",
       "game": "铁拳8",
       "title": "RenoDX - HDR Fix - Character Lighting - Tonemap - Color Grade",
+      "titleZh": "RenoDX - HDR 修复 - 角色光照 - 色调映射 - 色彩分级",
       "author": "Ritsu",
       "links": [
         "https://www.nexusmods.com/tekken8/mods/513",
@@ -11054,6 +11218,7 @@
       "kind": "hdr-mod",
       "game": "上古卷轴5：天际特别版",
       "title": "RenoDX Skyrim Special Edition",
+      "titleZh": "RenoDX - 上古卷轴5：天际特别版",
       "author": "Lego Liam Neeson",
       "links": [
         "https://www.nexusmods.com/skyrimspecialedition/mods/179261",
@@ -11108,6 +11273,7 @@
       "kind": "hdr-mod",
       "game": "指环王：北方战争 - 传承版",
       "title": "RenoDX - HDR Mod - Rendering Improvements - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 模组 - 渲染改进 - 色彩分级 - 效果",
       "author": "Hartapfel",
       "links": [
         "https://www.nexusmods.com/mods/3?game_id=9856"
@@ -11199,6 +11365,7 @@
       "kind": "hdr-mod",
       "game": "迸发",
       "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 模组 - 色彩分级 - 效果",
       "author": "Voosh",
       "links": [
         "https://www.nexusmods.com/thesurge/mods/4/",
@@ -11229,6 +11396,7 @@
       "kind": "hdr-mod",
       "game": "巫师3：狂猎",
       "title": "RenoDX - Tonemapping Overhaul - SDR and HDR support - Color Grading Suite - Post Processing Adjustments",
+      "titleZh": "RenoDX - 色调映射大修 - 支持 SDR 与 HDR - 色彩分级套件 - 后期处理调整",
       "author": "OopyDoopy (Jon)",
       "links": [
         "https://www.nexusmods.com/witcher3/mods/10900",
@@ -11244,6 +11412,7 @@
       "kind": "hdr-mod",
       "game": "巫师3：狂猎 — 重制版",
       "title": "RenoDX - Tonemapping Overhaul - SDR and HDR support - Color Grading Suite - Post Processing Adjustments",
+      "titleZh": "RenoDX - 色调映射大修 - 支持 SDR 与 HDR - 色彩分级套件 - 后期处理调整",
       "author": "OopyDoopy (Jon)",
       "links": [
         "https://www.nexusmods.com/witcher3/mods/10900",
@@ -11290,6 +11459,7 @@
       "kind": "hdr-mod",
       "game": "细胞分裂：黑名单",
       "title": "RenoDX - HDR - Color Grade for Splinter Cell Blacklist",
+      "titleZh": "RenoDX - 细胞分裂：黑名单 HDR - 色彩分级",
       "author": "Musa",
       "links": [
         "https://www.nexusmods.com/splintercellblacklist/mods/46",
@@ -11378,6 +11548,7 @@
       "kind": "hdr-mod",
       "game": "丘尼卡传说",
       "title": "RenoDX - HDR Mod",
+      "titleZh": "RenoDX - HDR 模组",
       "author": "ShortFuse",
       "links": [
         "https://www.nexusmods.com/tunic/mods/8",
@@ -11393,6 +11564,7 @@
       "kind": "hdr-mod",
       "game": "神秘海域：盗贼遗产合集",
       "title": "RenoDX - HDR Bug Fix",
+      "titleZh": "RenoDX - HDR 问题修复",
       "author": "Musa",
       "links": [
         "https://www.nexusmods.com/unchartedlegacyofthievescollection/mods/107",
@@ -11410,6 +11582,7 @@
       "kind": "hdr-mod",
       "game": "英灵神殿",
       "title": "RenoDX - Tonemapping Overhaul - Native HDR Added -- Color Grading Suite - Post Processing Adjustments",
+      "titleZh": "RenoDX - 色调映射大修 - 新增原生 HDR -- 色彩分级套件 - 后期处理调整",
       "author": "OopyDoopy (Jon)",
       "links": [
         "https://www.nexusmods.com/valheim/mods/2958",
@@ -11427,6 +11600,7 @@
       "kind": "hdr-mod",
       "game": "战锤40K：暗潮",
       "title": "RenoDX - HDR - Tonemap - Color Grade",
+      "titleZh": "RenoDX - HDR - 色调映射 - 色彩分级",
       "author": "Ritsu",
       "links": [
         "https://www.nexusmods.com/warhammer40kdarktide/mods/498"
@@ -11441,6 +11615,7 @@
       "kind": "hdr-mod",
       "game": "战锤40K：星际战士2",
       "title": "RenoDX - HDR - Tonemap - Color Grade",
+      "titleZh": "RenoDX - HDR - 色调映射 - 色彩分级",
       "author": "Ritsu",
       "links": [
         "https://www.nexusmods.com/warhammer40000spacemarine2/mods/207",
@@ -11456,6 +11631,7 @@
       "kind": "hdr-mod",
       "game": "看门狗",
       "title": "RenoDX - HDR Mod - Color Grade - Effects",
+      "titleZh": "RenoDX - HDR 模组 - 色彩分级 - 效果",
       "author": "Voosh",
       "links": [
         "https://www.nexusmods.com/watchdogs/mods/331",
@@ -11516,6 +11692,7 @@
       "kind": "hdr-mod",
       "game": "伊苏X -北境历险-",
       "title": "YS10 Fixed Native HDR - RenoDX",
+      "titleZh": "伊苏X -北境历险- 原生 HDR 修复 - RenoDX",
       "author": "Marat",
       "links": [
         "https://www.nexusmods.com/ysxnordics/mods/11",
@@ -11537,6 +11714,23 @@
       ],
       "gameAliases": [
         "Ys X: Proud Nordics"
+      ]
+    },
+    {
+      "id": "rdr2-heartell-ambient-voice-subtitles",
+      "section": "zh",
+      "kind": "patch",
+      "game": "荒野大镖客：救赎2",
+      "gameAliases": [
+        "Red Dead Redemption 2",
+        "RDR2",
+        "大表哥2"
+      ],
+      "title": "HearTell-AmbientVoiceSubtitles",
+      "titleZh": "但闻人语 · 环境语音字幕补全",
+      "author": "JohnWilliamsson",
+      "links": [
+        "https://www.nexusmods.com/reddeadredemption2/mods/9961"
       ]
     }
   ]

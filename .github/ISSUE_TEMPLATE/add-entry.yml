@@ -28,7 +28,7 @@ body:
     id: title
     attributes:
       label: 补丁或 MOD 名称
-      description: 填写原发布页上的具体名称，不用“简体中文补丁”等泛称代替。HDR 含 Nexus 链接时填 N 网发布页 MOD 原名；没有 N 网链接、仅以 RenoDX wiki 等为来源时填 RenoDX HDR。
+      description: 填写原发布页上的具体名称，不用“简体中文补丁”等泛称代替；另请附中文展示名（页面显示为「中文名 (原发布页名称)」，品牌词保留，原名本身为中文时可省）。HDR 含 Nexus 链接时填 N 网发布页 MOD 原名；没有 N 网链接、仅以 RenoDX wiki 等为来源时填 RenoDX HDR。
     validations:
       required: true
   - type: input

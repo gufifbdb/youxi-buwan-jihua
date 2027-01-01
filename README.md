@@ -29,6 +29,8 @@ HDR 支持目前收录 [RenoDX Mods wiki](https://github.com/clshortfuse/renodx/
 
 HDR 条目的游戏名优先采用官方或 Steam 简体中文名，缺失时采用可信百科或游戏库常用译名；官方中文名中的拉丁字母、缩写、数字或罗马数字可保留，英文原名和旧称保留在搜索别名中。条目含 Nexus Mods 链接时，资料名称 `title` 使用 N 网发布页的 MOD 原名；没有 N 网链接、仅以 RenoDX wiki 等为来源时保留 `RenoDX HDR`。RenoDX wiki 中下载入口只有 Discord 邀请链接的条目，会同时列出 GitHub wiki 页面链接和 Discord 邀请链接，并在 `HDR 支持` 标签后标注“仅Discord邀请链接，需自行注册下载”。
 
+MOD 名称在页面统一显示为「中文名 (英文原名)」：原发布页名称保留在 `title` 字段并用于括号展示与检索，中文展示名写入可选字段 `titleZh`；品牌词、平台名与技术缩写（如 RenoDX、DualSense、HDR、DLSS）保留原文，不添加来源未说明的功能或版本信息。发布页原名本身为中文或仅为品牌名（如 `RenoDX HDR`）的条目不重复括号。MOD 中文名与英文原名均可搜索。
+
 中文补丁和翻译修正卡片统一显示 **中文支持** 标签；DS5 条目沿用 **原生支持** 或 **MOD 支持** 标签；HDR 条目显示 **HDR 支持** 标签。全部列表、分类列表和搜索结果均保留类型标记。
 
 ## 许可

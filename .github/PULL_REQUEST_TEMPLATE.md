@@ -1,7 +1,7 @@
 ## 资料条目
 
 - 游戏名（常见中文名；官方中文名中的拉丁字母、缩写或罗马数字可保留；无中文名可填英文）：
-- MOD 名称（原发布页具体名称；HDR 有 N 网链接时用 N 网发布页 MOD 原名，没有 N 网链接、仅以 RenoDX wiki 等来源时用 `RenoDX HDR`）：
+- MOD 名称（原发布页具体名称；并附中文展示名 `titleZh`，页面显示为「中文名 (原发布页名称)」，品牌词保留、原名本身为中文时可省；HDR 有 N 网链接时用 N 网发布页 MOD 原名，没有 N 网链接、仅以 RenoDX wiki 等来源时用 `RenoDX HDR`）：
 - 所属板块 / 内部类型（中文支持：patch 或 translation-fix；DS5：native、controller-mod 或 ui-mod；HDR：hdr-mod）：
 - 作者名：
 - 原始来源链接（Nexus Mods、GitHub、Steam 创意工坊、小黑盒、GameBanana、GitHub Pages 快照、RenoDX 官方 wiki、Gitee 项目页或 B 站文章；HDR 若 wiki 下载入口只有 Discord 邀请链接，请同时提供 GitHub wiki 页面链接和 Discord 邀请链接。只作来源索引，不代表平台背书。请提供公开可访问的原作者 / 官方原页；多个 URL 每行一个）：
